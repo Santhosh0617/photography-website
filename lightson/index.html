@@ -302,8 +302,9 @@ html[lang=ta] .sx h2{font-size:clamp(30px,3.8vw,56px);line-height:1.25}
 @media(max-width:820px){.hl-row{grid-auto-columns:72vw}}
 .bigword{position:relative;height:170vh;background:#050c08}
 .bw-pin{position:sticky;top:0;height:100vh;overflow:hidden;display:grid;place-items:center;align-content:center}
-.bw-t{font:400 clamp(80px,19vw,300px)/1 var(--disp);white-space:nowrap;margin:0;color:transparent;background:#3a2a14 50% 40%/cover;-webkit-background-clip:text;background-clip:text;will-change:transform;transform:scale(var(--s,1))}
+.bw-t{font:400 clamp(80px,19vw,300px)/1.08 var(--disp);white-space:nowrap;margin:0 0 -.2em;padding:.04em .06em .24em;color:transparent;background:#3a2a14 50% 40%/cover;-webkit-background-clip:text;background-clip:text;will-change:transform;transform:scale(var(--s,1))}
 .bw-t.ld{background-image:url(img/c-temple-laugh-m.webp)}
+@media(max-width:600px){.bw-t{font-size:16vw}}
 .bw-s{margin-top:18px;color:var(--mute);font-size:clamp(16px,1.6vw,21px);opacity:var(--o,0);text-align:center;padding:0 20px}
 @media(prefers-reduced-motion:reduce){.story,.scrub,.bigword{height:auto}.story-pin,.scrub-pin,.bw-pin{position:relative}.sx{position:relative;opacity:1;translate:none;margin:30px 0}.sl{opacity:1}}
 .reel{position:relative;background:#040a07}
