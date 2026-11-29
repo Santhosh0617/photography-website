@@ -561,6 +561,11 @@ footer .logo .bsl{height:96px;width:124px}
 .hero.on .afb{animation:afb 1.5s cubic-bezier(.2,.8,.2,1) .15s both}
 @keyframes afb{0%{opacity:0;transform:scale(1.16)}40%{opacity:1;transform:scale(.97)}55%{transform:scale(1)}100%{opacity:.4;transform:scale(1)}}
 @media(prefers-reduced-motion:reduce){.afb{opacity:.4}.fc{filter:none}}
+/* no dragging or long-press menus on images; no selection on controls and decorative type.
+   Contact details, prices and package text stay selectable. */
+img,svg,video,canvas,a{-webkit-user-drag:none}
+img,video{-webkit-touch-callout:none}
+nav,.tabs,.bar,.btn,button,label,.chips,#filters,.lang,.logo,.igf,.wa,#intro,.hv,.hmeta,.hbars,.strip,.story-pics,.story-dots,.reel-bar,.rf .rfi,.gallery,.bw-t,.bw-s,#big,.pkc .ph,.igcard .qr,#vf{-webkit-user-select:none;user-select:none}
 </style>
 </head>
 <body>
@@ -1101,5 +1106,10 @@ $('#yr').textContent=new Date().getFullYear();
 }
 </script>
 <script src="js/lenis.min.js" defer></script>
+<script>
+/* stop the browser's ghost-drag of photos and links; on touch screens, no long-press "save image" menu over photos */
+document.addEventListener('dragstart',e=>{if(e.target.closest&&e.target.closest('img,svg,video,a,figure'))e.preventDefault()});
+if(matchMedia('(pointer:coarse)').matches)document.addEventListener('contextmenu',e=>{if(e.target.closest&&e.target.closest('img,video,figure,.hv,.gallery'))e.preventDefault()});
+</script>
 </body>
 </html>

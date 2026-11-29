@@ -544,6 +544,11 @@ html[lang=ta] .devnow b{font-family:var(--ta);font-size:16px}
 .gate::before{content:"";position:absolute;inset:12px 0;background:radial-gradient(70% 60% at 50% 50%,rgba(255,226,170,.10),rgba(255,214,150,.03) 70%,transparent);mix-blend-mode:screen;box-shadow:0 0 70px 14px rgba(255,206,130,.14)}
 .gate{z-index:2}
 html.vfon,html.vfon *{cursor:none!important}
+/* no dragging or long-press menus on images; no selection on controls and decorative type.
+   Contact details, prices and package text stay selectable. */
+img,svg,video,canvas,a{-webkit-user-drag:none}
+img,video{-webkit-touch-callout:none}
+nav,.tabs,.bar,.btn,button,label,.chips,#filters,.lang,.logo,.igf,.wa,#intro,.hv,.hmeta,.hbars,.strip,.story-pics,.story-dots,.reel-bar,.rf .rfi,.gallery,.bw-t,.bw-s,#big,.pkc .ph,.igcard .qr,#vf{-webkit-user-select:none;user-select:none}
 </style>
 </head>
 <body>
@@ -1119,5 +1124,10 @@ $('#yr').textContent=new Date().getFullYear();
 }
 </script>
 <script src="js/lenis.min.js" defer></script>
+<script>
+/* stop the browser's ghost-drag of photos and links; on touch screens, no long-press "save image" menu over photos */
+document.addEventListener('dragstart',e=>{if(e.target.closest&&e.target.closest('img,svg,video,a,figure'))e.preventDefault()});
+if(matchMedia('(pointer:coarse)').matches)document.addEventListener('contextmenu',e=>{if(e.target.closest&&e.target.closest('img,video,figure,.hv,.gallery'))e.preventDefault()});
+</script>
 </body>
 </html>
