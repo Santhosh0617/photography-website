@@ -230,6 +230,78 @@ html[lang=ta] .pc h3{font-size:16px}
 #compare .pkfull h5{color:#86868b}
 @media(prefers-reduced-motion:reduce){.pc,.pc li{opacity:1;transform:none;transition:none}.pc.hi,.pc .tag{animation:none}}
 
+/* ---------- package explorer ---------- */
+.px{margin-top:40px;background:#141416;border:1px solid #232326;border-radius:28px;padding:clamp(16px,2.6vw,32px)}
+.pxh{text-align:center;font-size:clamp(22px,2.4vw,30px);margin:4px 0 18px}
+.pxtabs{position:relative;display:flex;gap:2px;background:#1f1f22;border-radius:980px;padding:4px;overflow-x:auto;scrollbar-width:none;width:max-content;max-width:100%;margin:0 auto}
+.pxtabs::-webkit-scrollbar{display:none}
+.pxtabs button{flex:none;position:relative;z-index:1;border:0;background:none;color:#a1a1a6;font:600 14px var(--sans);padding:10px 18px;border-radius:980px;cursor:pointer;white-space:nowrap;transition:color .35s}
+.pxtabs button:hover{color:#f5f5f7}
+.pxtabs button[aria-selected=true]{color:#1b1206}
+.pxpill{position:absolute;left:0;top:4px;bottom:4px;width:0;border-radius:980px;background:linear-gradient(90deg,#d9a54a,#f0cf87);box-shadow:0 4px 18px -4px rgba(217,165,74,.6);transition:transform .55s var(--out),width .55s var(--out)}
+.pxpanel{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(16px,3vw,40px);align-items:center;margin-top:20px}
+.pxart{position:relative;width:100%;max-width:400px;aspect-ratio:1;justify-self:center}
+.pxart::before{content:"";position:absolute;inset:12%;border-radius:50%;background:radial-gradient(closest-side,rgba(217,165,74,.22),transparent);filter:blur(10px)}
+.pxart canvas{position:absolute;inset:0;width:100%;height:100%}
+.pxbody .pn{color:var(--gold2);font-weight:600;font-size:14px;margin:0}
+.pxbody h3{font-size:clamp(26px,3vw,40px);line-height:1.1;margin:4px 0 6px}
+.pxpr{font-size:clamp(24px,2.4vw,32px);font-weight:700;letter-spacing:-.02em;margin:0 0 20px;background:linear-gradient(90deg,#d9a54a,#f3d38b,#d9a54a);-webkit-background-clip:text;background-clip:text;color:transparent;display:inline-block}
+.pxcols{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.pxcols h5{margin:0 0 10px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#86868b}
+.pxcols ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.pxcols li{--j:0;display:flex;gap:10px;align-items:center;background:#1f1f22;border-radius:14px;padding:8px 12px 8px 8px;font-size:14px;line-height:1.35;transition:background .25s}
+.pxcols li:hover{background:#2a2a2e}
+.pi{width:32px;height:32px;border-radius:10px;background:rgba(217,165,74,.15);color:#e9c983;display:grid;place-items:center;flex:none}
+.pi svg{width:18px;height:18px}
+.pxbody .acts{margin-top:22px}
+.pxbody.sw li{animation:liin .55s var(--out) both;animation-delay:calc(var(--j)*.045s)}
+.pxbody.sw h3,.pxbody.sw .pxpr,.pxbody.sw .pn{animation:liin .5s var(--out) both}
+@keyframes liin{from{opacity:0;transform:translateY(14px)}}
+@media(max-width:860px){.pxpanel{grid-template-columns:1fr}.pxart{max-width:230px}.pxcols{grid-template-columns:1fr}.pxtabs button{padding:9px 14px;font-size:13px}}
+
+/* ---------- plan (green box + WhatsApp phone) ---------- */
+.planbox{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,4vw,56px);background:radial-gradient(120% 90% at 0% 0%,#1f7355,#14553f 45%,#0b3527);color:#fff;border-radius:32px;padding:clamp(22px,4vw,52px);position:relative;overflow:hidden}
+.planbox::after{content:"";position:absolute;right:-140px;top:-140px;width:460px;height:460px;border-radius:50%;background:radial-gradient(closest-side,rgba(233,201,131,.28),transparent);pointer-events:none;animation:drift 9s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(-80px,90px)}}
+.planbox>*{position:relative;z-index:1}
+.planbox .lede{color:rgba(255,255,255,.75)}
+.step{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px;margin:26px 0 12px}
+.step i{width:26px;height:26px;border-radius:50%;background:#e9c983;color:#1b1206;font:700 13px/26px var(--sans);text-align:center;font-style:normal;flex:none}
+.planbox .seg{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:8px;margin:0}
+.planbox .seg button{background:rgba(255,255,255,.08);border:1.5px solid rgba(255,255,255,.16);color:#fff;border-radius:16px;transition:background .25s,border-color .25s,box-shadow .25s,transform .25s}
+.planbox .seg button:hover{background:rgba(255,255,255,.15);transform:translateY(-2px)}
+.planbox .seg button b{color:rgba(255,255,255,.65)}
+.planbox .seg button[aria-pressed=true]{background:#fff;color:#14553f;border-color:#e9c983;box-shadow:0 0 0 2px #e9c983,0 10px 24px -10px rgba(0,0,0,.4)}
+.planbox .seg button[aria-pressed=true] b{color:#6e6e73}
+.planbox .f3 label{color:rgba(255,255,255,.75)}
+.planbox .f3 input{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.22);color:#fff;color-scheme:dark}
+.planbox .f3 input:focus{border-color:#e9c983;background:rgba(255,255,255,.16)}
+.phonecol{display:flex;flex-direction:column;align-items:center}
+.phonecol .step{margin-top:0;align-self:flex-start}
+.phone{background:#0b0b0c;border-radius:42px;padding:10px;box-shadow:0 40px 80px -30px rgba(0,0,0,.65),inset 0 0 0 1.5px #2c2c2e;max-width:330px;width:100%}
+.wa{border-radius:33px;overflow:hidden;background:#efeae2;display:flex;flex-direction:column;height:430px}
+.wah{display:flex;align-items:center;gap:10px;background:#075e54;color:#fff;padding:18px 14px 12px}
+.wah .av{width:38px;height:38px;border-radius:50%;background:#fff;display:grid;place-items:center;flex:none}
+.wah .av svg{width:28px;height:22px}
+.wah b{display:block;font-size:14.5px;line-height:1.2}.wah small{font-size:12px;opacity:.8}
+.wab{flex:1;padding:14px 12px;display:flex;flex-direction:column;justify-content:flex-end;gap:10px;overflow:hidden;background-color:#efeae2;background-image:radial-gradient(rgba(0,0,0,.05) 1px,transparent 1.2px);background-size:16px 16px}
+.chipday{align-self:center;background:#fff;font-size:11.5px;color:#54656f;padding:4px 10px;border-radius:8px;box-shadow:0 1px 1px rgba(0,0,0,.08)}
+.bub{align-self:flex-end;max-width:90%;background:#d9fdd3;color:#111;border-radius:12px 12px 3px 12px;padding:8px 10px 20px;font:14px/1.45 var(--sans);white-space:pre-wrap;position:relative;box-shadow:0 1px 1px rgba(0,0,0,.13);min-width:120px}
+.bub .tm{position:absolute;right:9px;bottom:4px;font-size:10.5px;color:#667781}
+.bub .tm b{color:#53bdeb;font-weight:600;margin-left:3px}
+.bub.pop{animation:pop .5s var(--out)}
+@keyframes pop{from{opacity:.1;transform:translateY(16px) scale(.94)}}
+.waf{display:flex;align-items:center;gap:8px;padding:8px 10px 12px;background:#f0f2f5}
+.waf span{flex:1;background:#fff;border-radius:20px;padding:9px 14px;font-size:13px;color:#8696a0}
+.waf i{width:36px;height:36px;border-radius:50%;background:#00a884;display:grid;place-items:center;color:#fff}
+.waf i svg{width:16px;height:16px}
+.planacts{display:flex;gap:10px;justify-content:center;margin-top:18px}
+.planbox .btn{background:#fff;color:#14553f}.planbox .btn:hover{background:#e9c983;color:#1b1206}
+.planbox .btn.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.6)}
+.planbox .btn.ghost:hover{background:#fff;color:#14553f}
+@media(max-width:900px){.planbox{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.planbox::after,.bub.pop,.pxbody.sw *{animation:none}}
+
 /* ---------- why / plan / contact ---------- */
 .why{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:32px}
 @media(max-width:900px){.why{grid-template-columns:1fr 1fr}}
@@ -301,6 +373,11 @@ img,video{-webkit-touch-callout:none}
 <symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></g><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></symbol>
 <symbol id="i-chk" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
 <symbol id="i-x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M7 7l10 10M17 7L7 17"/></symbol>
+<symbol id="i-cam" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 8h4l2-3h6l2 3h4v11H3z"/><circle cx="12" cy="13" r="3.5"/></g></symbol>
+<symbol id="i-vid" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="2.5" y="6" width="13" height="12" rx="2"/><path d="M15.5 10.5l6-3.5v10l-6-3.5z"/></g></symbol>
+<symbol id="i-drone" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="10" width="6" height="5" rx="1.5"/><path d="M9 11L5 7M15 11l4-4M9 14l-4 4M15 14l4 4M2.5 7h5M16.5 7h5M2.5 18h5M16.5 18h5"/></g></symbol>
+<symbol id="i-frame" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="1.5"/><rect x="7.5" y="6.5" width="9" height="11"/></g></symbol>
+<symbol id="i-heart" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.6 4.3 4.3 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10z"/></symbol>
 <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M7 4.5v15l13-7.5z"/></symbol>
 <symbol id="i-pause" viewBox="0 0 24 24"><path fill="currentColor" d="M6 4h4v16H6zM14 4h4v16h-4z"/></symbol>
 <symbol id="i-led" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"><rect x="4" y="7" width="40" height="26" rx="3"/><path d="M4 16h40M4 25h40M14 7v26M24 7v26M34 7v26M18 33l-3 9M30 33l3 9M12 42h24"/></g></symbol>
@@ -398,7 +475,11 @@ img,video{-webkit-touch-callout:none}
   <div class="pkrow" id="cmp"></div>
   <div class="pkdots" id="pkdots" aria-hidden="true"></div>
   <p class="swipe" data-ta="ஒப்பிட ஸ்வைப் செய்யுங்கள் →">Swipe to compare →</p>
-  <details class="full"><summary data-ta="முழு பேக்கேஜ் விவரங்கள்">Full package details</summary><div class="pkfull" id="pkfull"></div></details>
+  <div class="px rv" id="px">
+   <h3 class="pxh" data-ta="ஒவ்வொரு பேக்கேஜிலும் என்ன உள்ளது.">See everything in a package.</h3>
+   <div class="pxtabs" id="pxtabs" role="tablist" aria-label="Packages"></div>
+   <div class="pxpanel"><div class="pxart"><canvas id="pxLens" aria-hidden="true"></canvas></div><div class="pxbody" id="pxbody" role="tabpanel" aria-live="polite"></div></div>
+  </div>
   <p class="note" data-ta="விலைகள் மற்றும் விவரங்கள் ஸ்டுடியோவின் 2026 விலைப் பட்டியலிலிருந்து. தேதி மற்றும் இடத்தைப் பொறுத்து விலை பேசிக்கொள்ளலாம்.">Prices and details from the studio's 2026 price list. Prices negotiable based on date &amp; location.</p>
  </div>
 </section>
@@ -417,22 +498,27 @@ img,video{-webkit-touch-callout:none}
 
 <section class="sec" id="plan">
  <div class="wrap">
-  <h2 class="h-m rv" data-ta="உங்கள் திருமணத்தைத் திட்டமிடுங்கள்.">Plan your wedding.</h2>
-  <p class="lede rv" style="margin-top:14px" data-ta="பேக்கேஜையும் விவரங்களையும் தேர்ந்தெடுங்கள். நாங்கள் செய்தியை எழுதுகிறோம், நீங்கள் WhatsApp-ல் அனுப்புங்கள்.">Choose a package and add your details. We write the message; you send it on WhatsApp.</p>
-  <div class="plan">
-   <div class="card rv">
-    <span class="fl" data-ta="பேக்கேஜ்">Package</span>
+  <div class="planbox rv">
+   <div>
+    <h2 class="h-m" data-ta="உங்கள் திருமணத்தைத் திட்டமிடுங்கள்.">Plan your wedding.</h2>
+    <p class="lede" style="margin-top:12px" data-ta="பேக்கேஜையும் விவரங்களையும் தேர்ந்தெடுங்கள். நாங்கள் செய்தியை எழுதுகிறோம், நீங்கள் WhatsApp-ல் அனுப்புங்கள்.">Pick a package and add your details. We write the message; you send it on WhatsApp.</p>
+    <p class="step"><i>1</i><span data-ta="பேக்கேஜைத் தேர்ந்தெடுங்கள்">Pick a package</span></p>
     <div class="seg" id="seg"></div>
+    <p class="step"><i>2</i><span data-ta="உங்கள் விவரங்கள்">Add your details</span></p>
     <div class="f3">
      <label><span data-ta="உங்கள் பெயர்">Your name</span><input id="fName" autocomplete="name"></label>
      <label><span data-ta="முகூர்த்த தேதி">Muhurtham date</span><input id="fDate" type="date" min="2026-01-01"></label>
      <label><span data-ta="மண்டபம் / ஊர்">Venue or town</span><input id="fPlace"></label>
     </div>
    </div>
-   <div class="card rv" aria-live="polite">
-    <span class="fl" data-ta="உங்கள் செய்தி">Your message</span>
-    <pre class="msg" id="msg"></pre>
-    <div class="acts"><a class="btn" id="send" href="https://wa.me/917092410435" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg><span data-ta="WhatsApp-ல் அனுப்பு">Send on WhatsApp</span></a><button class="btn ghost" id="copy" type="button" data-ta="நகலெடு">Copy</button></div>
+   <div class="phonecol">
+    <p class="step"><i>3</i><span data-ta="WhatsApp-ல் அனுப்புங்கள்">Send it on WhatsApp</span></p>
+    <div class="phone" aria-live="polite"><div class="wa">
+     <div class="wah"><span class="av"><svg aria-hidden="true" style="--lk:#14553f;--lm:#3f6b58;--lh:#fff"><use href="#bslogo"/></svg></span><span><b>Big Shots Photography</b><small>+91 70924 10435</small></span></div>
+     <div class="wab"><span class="chipday" data-ta="இன்று">Today</span><div class="bub pop" id="msgb"><span id="msg"></span><span class="tm"><span id="tm"></span><b>✓✓</b></span></div></div>
+     <div class="waf" aria-hidden="true"><span data-ta="செய்தி">Message</span><i><svg><use href="#i-play"/></svg></i></div>
+    </div></div>
+    <div class="planacts"><a class="btn" id="send" href="https://wa.me/917092410435" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg><span data-ta="WhatsApp-ல் அனுப்பு">Send on WhatsApp</span></a><button class="btn ghost" id="copy" type="button" data-ta="நகலெடு">Copy</button></div>
    </div>
   </div>
  </div>
@@ -666,7 +752,6 @@ function renderCompare(){
  $('#cmp').innerHTML=PK.map((p,i)=>`<article class="pc${p.hi?' hi':''}" style="--i:${i}" data-i="${i}">${p.hi?`<span class="tag">★ ${T('Featured','சிறப்பு')}</span>`:''}<canvas aria-hidden="true"></canvas><span class="pn">${esc(T(p.n[0],p.n[1]))}</span><h3>${esc(T(p.t[0],p.t[1]))}</h3><p class="pr" aria-label="${p.p}">${RM||pkDone?p.p:priceAt(i)}</p><a class="btn sm" href="#plan" data-pk="${i}">${T('Choose','தேர்வு செய்')}</a>
   <ul>${ROWS.map((r,j)=>{const v=r[1][i],x=Array.isArray(v)?T(v[0],v[1]):v,lab=esc(T(r[0][0],r[0][1]));return x?`<li style="--j:${j}"><svg aria-hidden="true"><use href="#i-chk"/></svg><span>${lab}${x!==Y?`<small>${esc(x)}</small>`:''}</span></li>`:`<li class="off" style="--j:${j}"><svg aria-hidden="true"><use href="#i-x"/></svg><span>${lab}</span></li>`}).join('')}</ul></article>`).join('');
  $('#pkdots').innerHTML=PK.map((p,i)=>`<i class="${i===0?'on':''}"></i>`).join('');
- $('#pkfull').innerHTML=PK.map(p=>`<article><h4>${esc(T(p.n[0],p.n[1]))} — ${esc(T(p.t[0],p.t[1]))}</h4><p class="pr2">${p.p}</p><h5>${T('Coverage','கவரேஜ்')}</h5><ul>${p.c.map(x=>`<li>${esc(T(x[0],x[1]))}</li>`).join('')}</ul><h5>${T('Deliverables','உங்களுக்குக் கிடைப்பவை')}</h5><ul>${p.d.map(x=>`<li>${esc(T(x[0],x[1]))}</li>`).join('')}</ul></article>`).join('');
 }
 let hlI=0,hlT0=performance.now(),playing=!RM;const HLD=5000;
 function renderHL(){
@@ -679,21 +764,37 @@ $('#dots').addEventListener('click',e=>{const b=e.target.closest('button');if(b)
 $('#pp').addEventListener('click',()=>setPlay(!playing));
 let scT;$('#track').addEventListener('scroll',()=>{clearTimeout(scT);scT=setTimeout(()=>{const tr=$('#track'),mid=tr.scrollLeft+tr.clientWidth/2;let best=0,bd=1e9;$$('.slide').forEach((s,k)=>{const d=Math.abs(s.offsetLeft+s.clientWidth/2-mid);if(d<bd){bd=d;best=k}});if(best!==hlI){hlI=best;hlT0=performance.now();$$('.slide').forEach((x,k)=>x.classList.toggle('on',k===hlI));$$('#dots button').forEach((b,k)=>{b.classList.toggle('on',k===hlI);b.setAttribute('aria-selected',k===hlI)})}},120)},{passive:true});
 
+/* package explorer */
+let pxI=4;const pxS={ap:.05,yaw:.9};
+const ICO=x=>/Drone/i.test(x)?'drone':/LED/i.test(x)?'led':/Pre Wedding/i.test(x)?'heart':/Album/i.test(x)?'album':/Pendrive/i.test(x)?'usb':/Frame/i.test(x)?'frame':/Calendar/i.test(x)?'cal':/Video/i.test(x)?'vid':'cam';
+function movePill(){const b=$(`#pxtabs button[data-i="${pxI}"]`),pl=$('#pxtabs .pxpill');if(!b||!pl)return;pl.style.width=b.offsetWidth+'px';pl.style.transform=`translateX(${b.offsetLeft}px)`}
+function renderPX(anim){const p=PK[pxI],c=p.c.length;
+ $('#pxtabs').innerHTML='<span class="pxpill" aria-hidden="true"></span>'+PK.map((q,i)=>`<button role="tab" type="button" aria-selected="${i===pxI}" data-i="${i}">${esc(T(q.n[0],q.n[1]))}</button>`).join('');
+ const li=(x,j)=>`<li style="--j:${j}"><span class="pi"><svg aria-hidden="true"><use href="#i-${ICO(x[0])}"/></svg></span><span>${esc(T(x[0],x[1]))}</span></li>`;
+ $('#pxbody').innerHTML=`<p class="pn">${esc(T(p.n[0],p.n[1]))}${p.hi?' · ★ '+T('Featured','சிறப்பு'):''}</p><h3>${esc(T(p.t[0],p.t[1]))}</h3><p class="pxpr">${p.p}</p><div class="pxcols"><div><h5>${T('Coverage','கவரேஜ்')}</h5><ul>${p.c.map(li).join('')}</ul></div><div><h5>${T('Deliverables','உங்களுக்குக் கிடைப்பவை')}</h5><ul>${p.d.map((x,j)=>li(x,j+c)).join('')}</ul></div></div><div class="acts"><a class="btn" href="#plan" data-pk="${pxI}">${T('Enquire about this package','இந்த பேக்கேஜ் பற்றி விசாரிக்க')}</a></div>`;
+ const bd=$('#pxbody');bd.classList.remove('sw');if(anim&&!RM){void bd.offsetWidth;bd.classList.add('sw');pxS.ap=.05;pxS.yaw=.85}
+ movePill();requestAnimationFrame(movePill);
+}
+$('#pxtabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||+b.dataset.i===pxI)return;pxI=+b.dataset.i;renderPX(1);b.scrollIntoView({block:'nearest',inline:'center',behavior:RM?'auto':'smooth'})});
+$('#pxtabs').addEventListener('keydown',e=>{if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;pxI=(pxI+(e.key==='ArrowRight'?1:4))%5;renderPX(1);$(`#pxtabs button[data-i="${pxI}"]`).focus()});
+function drawPX(t){const cv=$('#pxLens'),[c,w,h]=fit(cv);c.clearRect(0,0,w,h);pxS.ap+=(PK[pxI].ap-pxS.ap)*(RM?1:.05);pxS.yaw+=((.28+.1*Math.sin(t/1600))-pxS.yaw)*(RM?1:.05);drawLens(c,w/2,h*.48,w*.32,{yaw:pxS.yaw,ap:pxS.ap})}
+addEventListener('resize',movePill);
+
 /* planner */
 let pk=-1;
 function renderSeg(){$('#seg').innerHTML=PK.map((p,i)=>`<button type="button" aria-pressed="${pk===i}" data-i="${i}">${esc(T(p.n[0],p.n[1]))}<b>${esc(T(p.t[0],p.t[1]))} · ${p.p}</b></button>`).join('')}
 function buildMsg(){const v=id=>$(id).value.trim(),Lx=["Hello Big Shots Photography! I'd like to enquire about wedding coverage.",""];
  if(v('#fName'))Lx.push('Name: '+v('#fName'));if(v('#fDate'))Lx.push('Muhurtham date: '+v('#fDate'));if(v('#fPlace'))Lx.push('Venue: '+v('#fPlace'));
  if(pk>=0)Lx.push('Package: '+PK[pk].n[0]+' – '+PK[pk].t[0]+' ('+PK[pk].p+')');return Lx.join('\n').trim()}
-function upd(){const m=buildMsg();$('#msg').textContent=m;$('#send').href='https://wa.me/917092410435?text='+encodeURIComponent(m)}
-$('#seg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;pk=+b.dataset.i;renderSeg();upd()});
+function upd(pop){const m=buildMsg();$('#msg').textContent=m;$('#tm').textContent=new Date().toLocaleTimeString('en-IN',{hour:'numeric',minute:'2-digit'});if(pop&&!RM){const b=$('#msgb');b.classList.remove('pop');void b.offsetWidth;b.classList.add('pop')}$('#send').href='https://wa.me/917092410435?text='+encodeURIComponent(m)}
+$('#seg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;pk=+b.dataset.i;renderSeg();upd(1)});
 $('#plan').addEventListener('input',upd);
-document.addEventListener('click',e=>{const a=e.target.closest('[data-pk]');if(a){pk=+a.dataset.pk;renderSeg();upd()}});
+document.addEventListener('click',e=>{const a=e.target.closest('[data-pk]');if(a){pk=+a.dataset.pk;renderSeg();upd(1)}});
 $('#copy').addEventListener('click',async()=>{const b=$('#copy');try{await navigator.clipboard.writeText(buildMsg());b.textContent=T('Copied','நகலெடுக்கப்பட்டது')}catch(e){const r=document.createRange();r.selectNodeContents($('#msg'));getSelection().removeAllRanges();getSelection().addRange(r)}setTimeout(()=>b.textContent=T('Copy','நகலெடு'),1600)});
 
 /* language */
 $$('[data-ta]').forEach(el=>el.dataset.en=el.innerHTML);
-function applyLang(){document.documentElement.lang=L;$$('[data-ta]').forEach(el=>{if(L==='ta')el.textContent=el.dataset.ta;else el.innerHTML=el.dataset.en});$('#lang').textContent=L==='ta'?'English':'தமிழ்';renderChips();renderCompare();renderHL();renderSeg();upd();setPlay(playing);requestAnimationFrame(()=>goHL(hlI))}
+function applyLang(){document.documentElement.lang=L;$$('[data-ta]').forEach(el=>{if(L==='ta')el.textContent=el.dataset.ta;else el.innerHTML=el.dataset.en});$('#lang').textContent=L==='ta'?'English':'தமிழ்';renderChips();renderCompare();renderPX();renderHL();renderSeg();upd();setPlay(playing);requestAnimationFrame(()=>goHL(hlI))}
 $('#lang').addEventListener('click',()=>{L=L==='ta'?'en':'ta';try{localStorage.setItem('bs5-lang',L)}catch(e){}applyLang()});
 
 /* reveal + nav highlight */
@@ -708,6 +809,7 @@ function loop(t){
  if(inView(clCv))drawCloser();
  if(!RM&&inView(fs))drawFocus(t);
  if(inView($('#cmp')))drawMinis(t);
+ if(inView($('#pxLens')))drawPX(t);
  if(playing&&hlVis){const f=clamp((performance.now()-hlT0)/HLD);const d=$('#dots button.on i');if(d)d.style.setProperty('--f',f);if(f>=1)goHL(hlI+1)}
  navOn();
  requestAnimationFrame(loop);
