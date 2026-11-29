@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Big Shots Photography</title>
+<meta name="description" content="Big Shots Photography, Tamil Nadu. Wedding Packages 2026: traditional, candid, cinematic, drone and pre wedding coverage.">
+<meta name="theme-color" content="#123a2b">
+<link rel="preload" href="fonts/big-shoulders-display-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/manrope-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/*
+VOICE: tender, celebratory, unhurried; a studio you trust with the one day.
+IDEA: the studio's own wedding album: ivory pages, bottle-green covers, pressed sage leaves.
+PICTURE: an arched photo frame holding a hand-drawn bride and groom, sprigs growing round it.
+COLOUR and TYPE: bottle green #123a2b on warm ivory #f7f3ea, sage #9fb39a, gold-leaf accent #b8954a. Big Shoulders Display / Cormorant Garamond / Manrope; Tamil in Catamaran + Noto Serif Tamil.
+LAYOUT: wordmark poster first screen, then album "pages" as full-width bands, green covers between.
+*/
+@font-face{font-family:"BSD";src:url(fonts/big-shoulders-display-latin-800-normal.woff2) format("woff2");font-weight:800;font-display:swap}
+@font-face{font-family:"Corm";src:url(fonts/cormorant-garamond-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Corm";src:url(fonts/cormorant-garamond-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Corm";src:url(fonts/cormorant-garamond-latin-500-italic.woff2) format("woff2");font-weight:500;font-style:italic;font-display:swap}
+@font-face{font-family:"Corm";src:url(fonts/cormorant-garamond-latin-600-italic.woff2) format("woff2");font-weight:600;font-style:italic;font-display:swap}
+@font-face{font-family:"Manr";src:url(fonts/manrope-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Manr";src:url(fonts/manrope-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Manr";src:url(fonts/manrope-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Script";src:url(fonts/great-vibes-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"TaSans";src:url(fonts/catamaran-tamil-400-normal.woff2) format("woff2");font-weight:400;unicode-range:U+0B80-0BFF,U+200C-200D;font-display:swap}
+@font-face{font-family:"TaSans";src:url(fonts/catamaran-tamil-700-normal.woff2) format("woff2");font-weight:600 800;unicode-range:U+0B80-0BFF,U+200C-200D;font-display:swap}
+@font-face{font-family:"TaSerif";src:url(fonts/noto-serif-tamil-tamil-600-normal.woff2) format("woff2");font-weight:400 800;unicode-range:U+0B80-0BFF,U+200C-200D;font-display:swap}
+@font-face{font-family:"Rupee";src:url(fonts/noto-serif-tamil-tamil-600-normal.woff2) format("woff2");unicode-range:U+20B9;font-display:swap}
+:root{color-scheme:light;--bg:#f7f3ea;--paper:#fffdf7;--ink:#14231c;--g:#123a2b;--g2:#1d4d3a;--sage:#9fb39a;--sage2:#dfe6d6;--gold:#b8954a;--line:#d9d3c2;
+--display:"Rupee","BSD","TaSerif","Arial Narrow",sans-serif;--serif:"Rupee","Corm","TaSerif",Georgia,serif;--sans:"Rupee","Manr","TaSans",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);overflow-x:clip}
+html[lang=ta] body{line-height:1.75}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{margin:0;font-weight:600;text-wrap:balance}
+h2{font:600 clamp(34px,5vw,52px)/1.05 var(--serif);color:var(--g)}
+html[lang=ta] h2{font-size:clamp(26px,3.6vw,40px);line-height:1.3}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(56px,8vw,112px) max(5vw,18px)}
+.lead{font-size:17px;max-width:60ch;color:#3b4a42;margin:14px 0 0}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 22px;border-radius:999px;font:600 15px/1.2 var(--sans);text-decoration:none;border:1.5px solid var(--g);cursor:pointer;transition:transform .2s,background .2s,color .2s}
+.btn svg{width:18px;height:18px;flex:none}
+.btn.solid{background:var(--g);color:var(--bg)}
+.btn.solid:hover{background:var(--g2)}
+.btn.ghost{background:transparent;color:var(--g)}
+.btn.ghost:hover{background:var(--g);color:var(--bg)}
+.btn.light{background:var(--bg);color:var(--g);border-color:var(--bg)}
+.btn.line-light{background:transparent;color:var(--bg);border-color:rgba(247,243,234,.6)}
+.btn:active{transform:scale(.98)}
+
+/* splash */
+.splash{position:fixed;inset:0;z-index:100;background:var(--bg);display:grid;place-items:center;animation:splashOut .7s ease 1.5s forwards;cursor:pointer}
+.splash .mk{display:grid;justify-items:center;gap:6px}
+.splash svg{width:92px;height:92px}
+.splash .ring{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1s ease forwards}
+.splash .core{opacity:0;transform-origin:50px 50px;transform:scale(.6);animation:pop .5s ease .6s forwards}
+.splash b{font:800 44px/1 var(--display);color:var(--g);opacity:0;animation:fade .5s ease .5s forwards}
+@keyframes splashOut{to{opacity:0;visibility:hidden}}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes pop{to{opacity:1;transform:none}}
+@keyframes fade{to{opacity:1}}
+.splash.gone{display:none}
+
+/* header */
+.top{position:sticky;top:0;z-index:50;background:rgba(247,243,234,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .3s}
+.top.scrolled{border-color:var(--line)}
+.top .in{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:20px;padding:10px max(5vw,18px)}
+.logo{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--g);font:800 24px/1 var(--display);letter-spacing:.01em;white-space:nowrap}
+.logo svg{width:30px;height:30px}
+.nav{display:flex;gap:4px;margin-left:auto}
+.nav a{padding:10px 12px;border-radius:999px;text-decoration:none;font-weight:600;font-size:14.5px;color:#33443b}
+.nav a:hover{background:var(--sage2);color:var(--g)}
+.lang{display:inline-flex;border:1.5px solid var(--g);border-radius:999px;padding:3px;gap:2px}
+.lang button{border:0;background:transparent;color:var(--g);font:600 14px/1 var(--sans);padding:9px 12px;border-radius:999px;cursor:pointer;min-height:36px}
+.lang button[aria-pressed=true]{background:var(--g);color:var(--bg)}
+.top .btn{min-height:42px;padding:9px 18px}
+@media(max-width:940px){.nav{display:none}.lang{margin-left:auto}}
+@media(max-width:480px){.top .btn{display:none}.logo{font-size:21px}}
+
+/* hero */
+.hero{position:relative;overflow-x:clip;padding:clamp(28px,5vw,64px) max(5vw,18px) clamp(48px,6vw,88px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,5vw,72px);align-items:center}
+.eyebrow{font:italic 600 22px/1.2 var(--serif);color:var(--g2);display:flex;align-items:center;gap:12px;margin:0 0 18px}
+.eyebrow::before{content:"";width:42px;height:1px;background:var(--g2)}
+.wm{font:800 clamp(92px,13.5vw,196px)/.8 var(--display);color:var(--g);margin:0;position:relative;display:inline-block;padding-bottom:.32em}
+.wm span{display:block}
+.wm .lens{display:inline-block;width:.66em;height:.66em;vertical-align:-.02em;margin:0 .015em}
+.wm .lens svg{width:100%;height:100%;display:block}
+.wm .scr{position:absolute;right:-.06em;bottom:0;font:400 .4em/1 "Script",cursive;color:var(--g);transform:rotate(-7deg);text-shadow:0 0 6px var(--bg),0 0 2px var(--bg),0 0 12px var(--bg)}
+.tag{font:500 clamp(22px,2.4vw,30px)/1.25 var(--serif);font-style:italic;color:var(--g2);margin:18px 0 0}
+html[lang=ta] .tag{font-style:normal;font-size:clamp(19px,2vw,24px);line-height:1.5}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.note{font:italic 500 18px/1.3 var(--serif);color:#53625a;margin:16px 0 0}
+html[lang=ta] .note{font-style:normal;font-size:15px}
+.arch{position:relative;justify-self:center;width:min(100%,460px);aspect-ratio:4/5}
+.arch .frame{position:absolute;inset:0;border-radius:999px 999px 18px 18px;overflow:hidden;background:var(--g);box-shadow:0 30px 60px -30px rgba(18,58,43,.55)}
+.arch .frame img{width:100%;height:100%;object-fit:cover;opacity:.9}
+.arch .frame::after{content:"";position:absolute;inset:12px;border:1px solid rgba(247,243,234,.55);border-radius:999px 999px 10px 10px;pointer-events:none}
+.arch .couple{position:absolute;inset:6% 4% 0;width:92%;height:94%;color:#fbf7ec}
+.arch .couple path,.arch .couple circle{fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.arch .couple .dot{fill:currentColor;stroke:none}
+.arch .spr{position:absolute;width:44%;color:var(--sage)}
+.arch .spr.a{left:-24%;bottom:6%;transform:rotate(-20deg)}
+.arch .spr.b{right:-20%;top:4%;transform:rotate(160deg) scaleX(-1)}
+.ph{position:absolute;left:14px;bottom:14px;z-index:2;background:rgba(247,243,234,.92);color:var(--g);font:600 12.5px/1 var(--sans);padding:7px 10px;border-radius:999px;display:inline-flex;gap:6px;align-items:center}
+.ph::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gold)}
+.arch .ph{left:50%;transform:translateX(-50%);bottom:22px;white-space:nowrap}
+@media (prefers-reduced-motion:no-preference){
+ .js .couple .dr{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2.4s ease 1.6s forwards}
+ .js .spr path{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.8s ease 1.9s forwards}
+}
+@media(max-width:860px){
+ .hero .wrap{grid-template-columns:1fr;text-align:left}
+ .arch{width:min(78vw,340px)}
+ .wm{font-size:min(31vw,170px)}
+}
+.leafbg{position:absolute;pointer-events:none;color:var(--sage);opacity:.55}
+.leafbg.l1{left:-30px;top:40px;width:180px;transform:rotate(30deg)}
+@media(max-width:860px){.leafbg.l1{display:none}}
+
+/* services strip */
+.strip{background:var(--g);color:var(--bg);padding:18px max(5vw,18px);overflow:hidden}
+.strip ul{list-style:none;margin:0 auto;padding:0;max-width:1240px;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 28px;font:italic 600 21px/1.4 var(--serif)}
+html[lang=ta] .strip ul{font-style:normal;font-size:16px}
+.strip li{display:flex;align-items:center;gap:28px}
+.strip li+li::before{content:"";flex:none;width:6px;height:6px;border-radius:50%;background:var(--sage)}
+.strip ul{gap:8px 28px}
+@media(max-width:600px){.strip li+li::before{display:none}.strip ul{gap:4px 18px;font-size:18px}}
+
+/* gallery */
+.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px 40px;margin-bottom:36px}
+.head .lead{margin-top:12px}
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:clamp(130px,14vw,200px);grid-auto-flow:dense;gap:14px}
+.gal figure.tall{grid-row:span 2}
+@media(max-width:700px){.gal{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:36vw;gap:10px}}
+.gal figure{margin:0;position:relative;border-radius:14px;overflow:hidden;background:var(--sage2);cursor:zoom-in}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.gal figure:hover img{transform:scale(1.04)}
+.gal figcaption{position:absolute;left:0;right:0;top:0;padding:16px 18px;color:#fffdf5;font:600 22px/1.15 var(--serif);text-shadow:0 1px 10px rgba(0,0,0,.25)}
+html[lang=ta] .gal figcaption{font-size:17px}
+.gal button{all:unset;position:absolute;inset:0;z-index:3;cursor:zoom-in}
+.gal button:focus-visible{outline:3px solid var(--gold);outline-offset:-3px}
+.small{font-size:14px;color:#5a675f}
+dialog.lb{border:0;padding:0;background:transparent;max-width:min(92vw,1100px);max-height:90vh;overflow:visible}
+dialog.lb::backdrop{background:rgba(10,26,19,.9)}
+dialog.lb img{max-height:80vh;width:auto;border-radius:10px;margin:auto}
+dialog.lb p{color:#f7f3ea;text-align:center;font:500 20px/1.3 var(--serif);margin:12px 0 0}
+.lbx{position:fixed;display:flex;gap:10px;top:16px;right:16px}
+.lbx button,.carr button{width:48px;height:48px;border-radius:50%;border:1.5px solid currentColor;background:transparent;color:#f7f3ea;font:600 20px/1 var(--sans);cursor:pointer}
+
+/* packages */
+.pk{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.cards{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;align-items:stretch}
+.card{position:relative;background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:24px 20px 22px;display:flex;flex-direction:column}
+.card .no{font:600 13px/1 var(--sans);color:#62705f}
+.card h3{font:600 25px/1.1 var(--serif);color:var(--g);margin:10px 0 2px}
+html[lang=ta] .card h3{font-size:19px;line-height:1.4}
+.price{font:800 46px/1 var(--display);color:var(--g);margin:14px 0 16px;white-space:nowrap;letter-spacing:.01em}
+.card h4{font:700 12.5px/1 var(--sans);color:#62705f;margin:16px 0 8px}
+.card ul{list-style:none;padding:0;margin:0;display:grid;gap:7px;font-size:14.5px;line-height:1.4}
+.card li{padding-left:20px;position:relative}
+.card li::before{content:"";position:absolute;left:2px;top:.45em;width:9px;height:9px;border-radius:50% 0;background:var(--sage);transform:rotate(-45deg)}
+.card .sp{flex:1}
+.card .btn{margin-top:20px;width:100%;min-height:46px}
+.card.star{background:var(--g);color:var(--bg);border-color:var(--g);box-shadow:0 30px 60px -28px rgba(18,58,43,.7)}
+.card.star h3,.card.star .price{color:var(--bg)}
+.card.star .no,.card.star h4{color:var(--sage)}
+.card.star li::before{background:var(--gold)}
+.card.star .btn{background:var(--bg);color:var(--g);border-color:var(--bg)}
+.badge{position:absolute;top:-13px;right:18px;background:var(--gold);color:#1b1408;font:700 12.5px/1 var(--sans);padding:7px 11px;border-radius:999px;display:flex;gap:5px;align-items:center}
+.badge svg{width:13px;height:13px}
+.carr{display:none;gap:10px;justify-content:flex-end;margin-top:14px}
+.carr button{color:var(--g)}
+@media(max-width:1180px){
+ .cards{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding:18px 2px 8px;margin:0 -2px;scrollbar-width:none}
+ .cards::-webkit-scrollbar{display:none}
+ .cards{align-items:flex-start}
+ .card{flex:0 0 min(84vw,320px);scroll-snap-align:start}
+ .carr{display:flex}
+}
+.neg{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;justify-content:space-between;margin-top:26px;padding:18px 22px;border:1px dashed var(--sage);border-radius:14px}
+.neg p{margin:0;font:italic 600 22px/1.3 var(--serif);color:var(--g2)}
+html[lang=ta] .neg p{font-style:normal;font-size:17px}
+.cmpw{margin-top:48px}
+.cmpw h3{font:600 28px/1.1 var(--serif);color:var(--g);margin-bottom:14px}
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:16px;background:var(--bg)}
+table.cmp{border-collapse:collapse;width:100%;min-width:820px;font-size:14px;line-height:1.35}
+.cmp th,.cmp td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.cmp thead th{font:600 15px/1.2 var(--sans);color:var(--g);background:var(--sage2)}
+.cmp thead th span{display:block;font:800 24px/1 var(--display);margin-top:4px}
+.cmp tbody th{font-weight:600;color:#33443b;position:sticky;left:0;background:var(--bg);min-width:150px;box-shadow:1px 0 0 var(--line)}
+.cmp thead th:first-child{position:sticky;left:0;z-index:1}
+.cmp .s5{background:rgba(18,58,43,.06)}
+.cmp thead .s5{background:var(--g);color:var(--bg)}
+.cmp .no{color:#a7a99c}
+.cmp .yes{color:var(--g);font-weight:600}
+.cmp tr:last-child>*{border-bottom:0}
+
+/* add-ons + steps */
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(36px,6vw,90px)}
+@media(max-width:860px){.two{grid-template-columns:1fr}}
+.adds{display:grid;gap:14px;margin-top:28px}
+.add{display:flex;gap:18px;align-items:center;padding:18px;border-radius:16px;background:var(--paper);border:1px solid var(--line)}
+.add svg{width:56px;height:56px;flex:none;color:var(--g)}
+.add b{display:block;font:600 24px/1.1 var(--serif);color:var(--g)}
+html[lang=ta] .add b{font-size:19px}
+.add span{font-size:14.5px;color:#55635b}
+.steps{list-style:none;margin:28px 0 0;padding:0;counter-reset:s;display:grid;gap:0}
+.steps li{counter-increment:s;display:grid;grid-template-columns:56px 1fr;gap:16px;padding:0 0 26px;position:relative}
+.steps li::before{content:counter(s);width:48px;height:48px;border-radius:50%;border:1.5px solid var(--g);display:grid;place-items:center;font:800 24px/1 var(--display);color:var(--g);background:var(--bg);z-index:1}
+.steps li::after{content:"";position:absolute;left:24px;top:48px;bottom:0;width:1px;background:var(--sage)}
+.steps li:last-child::after{display:none}
+.steps b{display:block;font:600 22px/1.2 var(--serif);color:var(--g);margin-top:8px}
+html[lang=ta] .steps b{font-size:18px}
+.steps p{margin:4px 0 0;color:#4a5850;font-size:15.5px}
+
+/* instagram */
+.ig{background:var(--g);color:var(--bg);position:relative;overflow:hidden}
+.ig h2{color:var(--bg)}
+.ig .lead{color:#d9e2d2}
+.ig .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(32px,6vw,80px);align-items:center}
+@media(max-width:760px){.ig .wrap{grid-template-columns:1fr}}
+.qr{background:var(--bg);color:var(--g);border-radius:24px;padding:22px;width:min(100%,290px);justify-self:center;text-align:center;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+.qr .code{background:#fff;padding:16px;border-radius:14px;position:relative}
+.qr .code svg{width:100%;height:auto;display:block;color:#0d2a1f}
+.qr .handle{display:block;font:700 15px/1.3 var(--sans);margin-top:14px;word-break:break-all}
+.qr .small{margin:4px 0 0;font-size:13px}
+.igrow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:30px;max-width:520px}
+.igrow div{aspect-ratio:1;background:var(--g2);border-radius:10px;overflow:hidden;position:relative}
+.igrow img{width:100%;height:100%;object-fit:cover}
+.ig .ctas{margin-top:26px}
+.ig .leafbg{right:-40px;bottom:-30px;width:260px;opacity:.18;transform:rotate(-140deg);color:var(--bg)}
+
+/* contact */
+.cgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:8px}
+@media(max-width:860px){.cgrid{grid-template-columns:1fr}}
+.cc{display:flex;gap:16px;align-items:center;padding:20px;border-radius:18px;background:var(--paper);border:1px solid var(--line);text-decoration:none;transition:border-color .2s,transform .2s}
+.cc:hover{border-color:var(--g);transform:translateY(-2px)}
+.cc .ic{width:52px;height:52px;border-radius:50%;background:var(--g);color:var(--bg);display:grid;place-items:center;flex:none}
+.cc .ic svg{width:24px;height:24px}
+.cc small{display:block;font-size:13px;color:#5d6a62;font-weight:600}
+.cc b{display:block;font:700 17px/1.3 var(--sans);color:var(--g);overflow-wrap:anywhere}
+@media(max-width:420px){.cc b{font-size:15.5px}}
+.enq{margin-top:28px;padding:clamp(20px,3vw,32px);border-radius:20px;background:var(--sage2);display:grid;grid-template-columns:repeat(4,minmax(0,1fr)) auto;gap:14px;align-items:end}
+.enq h3{grid-column:1/-1;font:600 26px/1.1 var(--serif);color:var(--g)}
+html[lang=ta] .enq h3{font-size:20px}
+.enq label{display:grid;gap:6px;font-size:13.5px;font-weight:600;color:#33443b}
+.enq input,.enq select{font:16px var(--sans);min-height:48px;padding:10px 12px;border:1.5px solid #b9c4b2;border-radius:12px;background:var(--paper);color:var(--ink);width:100%}
+.enq input:focus,.enq select:focus{border-color:var(--g);outline:none;box-shadow:0 0 0 3px rgba(18,58,43,.15)}
+.enq .small{grid-column:1/-1;margin:0}
+@media(max-width:1000px){.enq{grid-template-columns:repeat(2,minmax(0,1fr))}.enq .btn{grid-column:1/-1}}
+@media(max-width:520px){.enq{grid-template-columns:1fr}}
+
+/* footer */
+.cta{background:var(--g);color:var(--bg);text-align:center;position:relative;overflow:hidden}
+.cta h2{color:var(--bg);font-size:clamp(36px,6vw,68px);max-width:20ch;margin:0 auto}
+html[lang=ta] .cta h2{font-size:clamp(26px,4vw,44px);max-width:22ch}
+.cta .ctas{justify-content:center}
+.cta .note{color:#cbd7c6}
+.cta .leafbg{opacity:.16;color:var(--bg);width:240px}
+.cta .leafbg.x{left:-50px;top:-20px;transform:rotate(40deg)}
+.cta .leafbg.y{right:-50px;bottom:-20px;transform:rotate(-140deg)}
+footer{background:#0d2a1f;color:#c9d4c4;padding:36px max(5vw,18px) 40px;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:18px 40px;justify-content:space-between;align-items:center}
+footer .logo{color:var(--bg)}
+footer a{color:#f7f3ea}
+footer p{margin:0}
+.credit{max-width:1240px;margin:22px auto 0;padding-top:18px;border-top:1px solid rgba(247,243,234,.15);font-size:13px;color:#9fb0a2}
+
+/* mobile action bar */
+.mbar{display:none}
+@media(max-width:760px){
+ .mbar{display:grid;grid-template-columns:repeat(3,1fr);position:fixed;left:10px;right:10px;bottom:10px;z-index:60;background:var(--g);border-radius:18px;padding:6px;box-shadow:0 12px 30px -8px rgba(13,42,31,.55);transform:translateY(130%);transition:transform .35s}
+ .mbar.on{transform:none}
+ .mbar a{display:grid;justify-items:center;gap:2px;color:var(--bg);text-decoration:none;font:600 12.5px/1.2 var(--sans);padding:8px 4px;border-radius:12px;min-height:48px}
+ .mbar a:active{background:var(--g2)}
+ .mbar svg{width:20px;height:20px}
+ footer{padding-bottom:110px}
+}
+
+/* reveal */
+@media (prefers-reduced-motion:no-preference){
+ .js .rv{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+ .js .rv.in{opacity:1;transform:none}
+}
+@media (prefers-reduced-motion:reduce){.splash{display:none}*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="lens" viewBox="0 0 100 100">
+  <circle cx="50" cy="50" r="48" fill="#123a2b"/>
+  <circle cx="50" cy="50" r="39" fill="none" stroke="#f7f3ea" stroke-width="3.5"/>
+  <circle cx="50" cy="50" r="31" fill="#1d4d3a"/>
+  <g stroke="#123a2b" stroke-width="2.2" fill="none"><path d="M50 22 62 46M76 42 56 60M70 72 46 66M38 80 40 56M22 58 40 44M28 28 52 36"/></g>
+  <circle cx="50" cy="50" r="15" fill="#0b2219"/>
+  <circle cx="50" cy="50" r="15" fill="none" stroke="#9fb39a" stroke-width="1.5"/>
+  <ellipse cx="40" cy="38" rx="7" ry="4.5" fill="#f7f3ea" opacity=".85" transform="rotate(-35 40 38)"/>
+  <circle cx="60" cy="61" r="2.4" fill="#f7f3ea" opacity=".5"/>
+ </symbol>
+ <symbol id="sprig" viewBox="0 0 200 120">
+  <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+   <path pathLength="1" d="M6 112C50 92 110 62 194 14"/>
+   <path pathLength="1" d="M40 96C30 74 40 56 58 50C62 70 56 86 40 96Z"/>
+   <path pathLength="1" d="M48 92C68 102 88 100 100 86C82 76 62 78 48 92Z"/>
+   <path pathLength="1" d="M86 74C80 52 92 34 112 30C114 52 104 66 86 74Z"/>
+   <path pathLength="1" d="M96 68C116 80 138 78 150 62C130 52 110 54 96 68Z"/>
+   <path pathLength="1" d="M134 46C130 28 142 14 160 12C160 30 150 42 134 46Z"/>
+   <path pathLength="1" d="M144 40C160 48 176 46 186 34C170 26 156 28 144 40Z"/>
+   <path pathLength="1" d="M60 70 54 60M112 44 106 40M66 92 78 88"/>
+  </g>
+ </symbol>
+ <symbol id="i-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></symbol>
+ <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.2z"/></symbol>
+ <symbol id="i-mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 6h18v12H3zM3 7l9 6 9-6"/></symbol>
+ <symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></g><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></symbol>
+ <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"/></symbol>
+ <symbol id="i-pk" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7l1.5-3h5L16 7"/><circle cx="12" cy="13.5" r="3.5"/></g></symbol>
+</svg>
+
+<div class="splash" id="splash" aria-hidden="true">
+ <div class="mk">
+  <svg viewBox="0 0 100 100"><circle class="ring" pathLength="1" cx="50" cy="50" r="46" fill="none" stroke="#123a2b" stroke-width="3"/><g class="core"><use href="#lens" x="12" y="12" width="76" height="76"/></g></svg>
+  <b>BiG SHOTS</b>
+ </div>
+</div>
+
+<header class="top" id="top">
+ <div class="in">
+  <a class="logo" href="#home" aria-label="Big Shots Photography, home"><svg><use href="#lens"/></svg>BiG SHOTS</a>
+  <nav class="nav" aria-label="Sections">
+   <a href="#work" data-i="nWork">Work</a>
+   <a href="#packages" data-i="nPk">Packages</a>
+   <a href="#addons" data-i="nAdd">Add-ons</a>
+   <a href="#instagram" data-i="nIg">Instagram</a>
+   <a href="#contact" data-i="nContact">Contact</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Language">
+   <button type="button" data-l="en" aria-pressed="true">EN</button>
+   <button type="button" data-l="ta" aria-pressed="false" lang="ta">தமிழ்</button>
+  </div>
+  <a class="btn solid" href="#contact" data-i="bookShort">Book a date</a>
+ </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+ <svg class="leafbg l1" viewBox="0 0 200 120" aria-hidden="true"><use href="#sprig"/></svg>
+ <div class="wrap">
+  <div>
+   <p class="eyebrow" data-i="pkHead">Wedding Packages 2026</p>
+   <h1 class="wm" aria-label="Big Shots Photography">
+    <span aria-hidden="true">BiG</span>
+    <span aria-hidden="true">SH<i class="lens"><svg><use href="#lens"/></svg></i>TS</span>
+    <span class="scr" aria-hidden="true">Photography</span>
+   </h1>
+   <p class="tag" data-i="tagline">Capturing moments, creating memories</p>
+   <div class="ctas">
+    <a class="btn solid" href="#contact"><svg><use href="#i-phone"/></svg><span data-i="bookCta">Book your muhurtham date</span></a>
+    <a class="btn ghost" href="#packages"><svg><use href="#i-pk"/></svg><span data-i="seePk">See the 5 packages</span></a>
+   </div>
+   <p class="note" data-i="neg">Prices negotiable based on date &amp; location</p>
+  </div>
+  <div class="arch">
+   <svg class="spr a" viewBox="0 0 200 120" aria-hidden="true"><use href="#sprig"/></svg>
+   <svg class="spr b" viewBox="0 0 200 120" aria-hidden="true"><use href="#sprig"/></svg>
+   <div class="frame">
+    <img src="img/hero.webp" width="1100" height="1375" alt="" fetchpriority="high">
+    <svg class="couple" viewBox="0 0 400 480" role="img" aria-label="Line drawing of a bride and groom, foreheads close">
+     <!-- groom -->
+     <path class="dr" pathLength="1" d="M118 300C112 262 98 236 100 200C102 140 140 104 182 112C200 116 206 132 204 148C203 158 210 166 214 176C216 181 208 183 206 186C208 192 206 196 202 198C206 204 202 212 196 216C184 226 168 224 160 230L160 262"/>
+     <path class="dr" pathLength="1" d="M104 176C102 132 136 98 184 106C198 108 208 118 208 132"/>
+     <path class="dr" pathLength="1" d="M132 176C122 170 118 190 132 194"/>
+     <path class="dr" pathLength="1" d="M160 262C150 280 136 292 114 300C78 316 60 360 54 440"/>
+     <path class="dr" pathLength="1" d="M160 262L178 304L196 272L210 252"/>
+     <path class="dr" pathLength="1" d="M178 304C186 340 190 390 188 440"/>
+     <path class="dr" pathLength="1" d="M126 330C140 350 146 380 144 420"/>
+     <!-- bride -->
+     <path class="dr" pathLength="1" d="M320 330C326 290 334 256 330 220C326 170 290 140 252 150C236 154 230 168 232 182C233 190 226 198 222 206C220 211 228 212 230 214C228 220 231 224 234 226C230 232 234 240 240 242C252 250 266 246 274 252L276 282"/>
+     <path class="dr" pathLength="1" d="M248 152C282 126 336 148 348 206C356 250 344 300 360 350C368 380 372 420 380 460"/>
+     <circle class="dr" pathLength="1" cx="316" cy="198" r="20"/>
+     <path class="dr" pathLength="1" d="M276 282C300 300 340 312 360 380"/>
+     <path class="dr" pathLength="1" d="M244 300C256 324 278 324 290 302"/>
+     <path class="dr" pathLength="1" d="M270 302C282 350 268 400 250 460"/>
+     <path class="dr" pathLength="1" d="M284 236c-2 10 4 14 0 20"/>
+     <circle class="dot" cx="240" cy="170" r="2.6"/>
+     <circle class="dot" cx="284" cy="258" r="3"/>
+     <g class="dot"><circle cx="300" cy="182" r="3.2"/><circle cx="296" cy="196" r="3.2"/><circle cx="300" cy="210" r="3.2"/><circle cx="310" cy="220" r="3.2"/><circle cx="324" cy="220" r="3.2"/><circle cx="334" cy="210" r="3.2"/></g>
+    </svg>
+   </div>
+   <span class="ph" data-i="phHero">Placeholder: studio's hero photo</span>
+  </div>
+ </div>
+</section>
+
+<div class="strip" aria-label="Services">
+ <ul>
+  <li data-i="s1">Traditional photo &amp; video</li>
+  <li data-i="s2">Candid</li>
+  <li data-i="s3">Cinematic films</li>
+  <li data-i="s4">Drone</li>
+  <li data-i="s5">Pre wedding</li>
+ </ul>
+</div>
+
+<section class="band" id="work">
+ <div class="wrap">
+  <div class="head rv">
+   <div>
+    <h2 data-i="workH">Our work</h2>
+    <p class="lead" data-i="workP">Muhurtham, rituals, reception and the quiet in-between moments, photographed and filmed across Tamil Nadu.</p>
+   </div>
+   <p class="small" data-i="workNote">Frames below are placeholders, sized for the studio's own WebP photos.</p>
+  </div>
+  <div class="gal" id="gal"></div>
+ </div>
+</section>
+
+<section class="band pk" id="packages">
+ <div class="wrap">
+  <div class="head rv">
+   <div>
+    <h2 data-i="pkHead">Wedding Packages 2026</h2>
+    <p class="lead" data-i="pkP">Five packages, from basic traditional coverage to the full premium day with pre wedding shoot.</p>
+   </div>
+  </div>
+  <div class="cards rv" id="cards" tabindex="0" aria-label="Packages"></div>
+  <div class="carr"><button type="button" id="prev" aria-label="Previous package">&#8592;</button><button type="button" id="next" aria-label="Next package">&#8594;</button></div>
+  <div class="neg rv"><p data-i="neg">Prices negotiable based on date &amp; location</p><a class="btn ghost" id="waNeg" href="https://wa.me/917092410435"><svg><use href="#i-wa"/></svg><span data-i="askQuote">Ask for your quote</span></a></div>
+  <div class="cmpw rv">
+   <h3 data-i="cmpH">Compare side by side</h3>
+   <div class="scroll"><table class="cmp" id="cmp"></table></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="addons">
+ <div class="wrap two">
+  <div class="rv">
+   <h2 data-i="addH">Add-ons available</h2>
+   <p class="lead" data-i="addP">Add any of these to a package for the reception or sangeet.</p>
+   <div class="adds">
+    <div class="add"><svg viewBox="0 0 56 56" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="8" width="46" height="30" rx="3"/><path d="M5 18h46M5 28h46M16 8v30M28 8v30M40 8v30M22 38l-4 10M34 38l4 10M14 48h28"/></g></svg><div><b data-i="a1">LED Wall</b><span data-i="a1d">A big screen so every guest sees the stage.</span></div></div>
+    <div class="add"><svg viewBox="0 0 56 56" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="16" y="5" width="24" height="30" rx="5"/><circle cx="28" cy="18" r="6"/><circle cx="28" cy="18" r="2" fill="currentColor"/><path d="M28 35v12M18 51h20M22 28h12"/></g></svg><div><b data-i="a2">Selfie Booth</b><span data-i="a2d">Guests take their own photos through the evening.</span></div></div>
+    <div class="add"><svg viewBox="0 0 56 56" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><ellipse cx="28" cy="40" rx="20" ry="7"/><path d="M8 26a20 7 0 0 1 8-5M48 26a20 7 0 0 0-8-5"/></g><text x="28" y="27" text-anchor="middle" font-size="12" font-weight="700" fill="currentColor" font-family="Manr,sans-serif">360°</text></svg><div><b data-i="a3">360° Spin</b><span data-i="a3d">Slow-motion spinning video clips to share.</span></div></div>
+   </div>
+  </div>
+  <div class="rv" id="booking">
+   <h2 data-i="howH">How booking works</h2>
+   <ol class="steps">
+    <li><div><b data-i="st1">Tell us your date</b><p data-i="st1p">Call or WhatsApp with your muhurtham date, venue and the functions you want covered.</p></div></li>
+    <li><div><b data-i="st2">Pick a package</b><p data-i="st2p">Choose one of the five packages and any add-ons. We help you match coverage to your events.</p></div></li>
+    <li><div><b data-i="st3">Confirm your quote</b><p data-i="st3p">Prices are negotiable based on date and location, so we agree the final price before blocking your date.</p></div></li>
+    <li><div><b data-i="st4">We capture, you relive</b><p data-i="st4p">After the wedding you receive your albums, pendrive and frames as listed in your package.</p></div></li>
+   </ol>
+   <p class="small" data-i="stNote">Draft wording for the studio to confirm.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band ig" id="instagram">
+ <svg class="leafbg" viewBox="0 0 200 120" aria-hidden="true"><use href="#sprig"/></svg>
+ <div class="wrap">
+  <div class="rv">
+   <h2 data-i="igH">Follow our latest weddings</h2>
+   <p class="lead" data-i="igP">New shoots, reels and photo frames go up on Instagram first. Scan the code or tap to follow.</p>
+   <div class="igrow" aria-hidden="true">
+    <div><img src="img/ph-03.webp" width="900" height="1125" alt="" loading="lazy" decoding="async"></div>
+    <div><img src="img/ph-06.webp" width="1200" height="800" alt="" loading="lazy" decoding="async"></div>
+    <div><img src="img/ph-01.webp" width="900" height="1125" alt="" loading="lazy" decoding="async"></div>
+   </div>
+   <div class="ctas"><a class="btn light" href="https://www.instagram.com/big_shotsphotography/"><svg><use href="#i-ig"/></svg>@BIG_SHOTSPHOTOGRAPHY</a></div>
+  </div>
+  <div class="qr rv">
+   <div class="code"><svg viewBox="0 0 33 33" shape-rendering="crispEdges" role="img" aria-label="QR code linking to instagram.com/big_shotsphotography"><path fill="currentColor" d="M0,0h1v1h-1zM1,0h1v1h-1zM2,0h1v1h-1zM3,0h1v1h-1zM4,0h1v1h-1zM5,0h1v1h-1zM6,0h1v1h-1zM8,0h1v1h-1zM9,0h1v1h-1zM10,0h1v1h-1zM11,0h1v1h-1zM14,0h1v1h-1zM15,0h1v1h-1zM16,0h1v1h-1zM18,0h1v1h-1zM19,0h1v1h-1zM23,0h1v1h-1zM26,0h1v1h-1zM27,0h1v1h-1zM28,0h1v1h-1zM29,0h1v1h-1zM30,0h1v1h-1zM31,0h1v1h-1zM32,0h1v1h-1zM0,1h1v1h-1zM6,1h1v1h-1zM8,1h1v1h-1zM10,1h1v1h-1zM14,1h1v1h-1zM16,1h1v1h-1zM17,1h1v1h-1zM23,1h1v1h-1zM24,1h1v1h-1zM26,1h1v1h-1zM32,1h1v1h-1zM0,2h1v1h-1zM2,2h1v1h-1zM3,2h1v1h-1zM4,2h1v1h-1zM6,2h1v1h-1zM9,2h1v1h-1zM13,2h1v1h-1zM14,2h1v1h-1zM15,2h1v1h-1zM18,2h1v1h-1zM19,2h1v1h-1zM20,2h1v1h-1zM22,2h1v1h-1zM26,2h1v1h-1zM28,2h1v1h-1zM29,2h1v1h-1zM30,2h1v1h-1zM32,2h1v1h-1zM0,3h1v1h-1zM2,3h1v1h-1zM3,3h1v1h-1zM4,3h1v1h-1zM6,3h1v1h-1zM8,3h1v1h-1zM11,3h1v1h-1zM15,3h1v1h-1zM18,3h1v1h-1zM19,3h1v1h-1zM22,3h1v1h-1zM23,3h1v1h-1zM24,3h1v1h-1zM26,3h1v1h-1zM28,3h1v1h-1zM29,3h1v1h-1zM30,3h1v1h-1zM32,3h1v1h-1zM0,4h1v1h-1zM2,4h1v1h-1zM3,4h1v1h-1zM4,4h1v1h-1zM6,4h1v1h-1zM9,4h1v1h-1zM10,4h1v1h-1zM11,4h1v1h-1zM13,4h1v1h-1zM16,4h1v1h-1zM18,4h1v1h-1zM21,4h1v1h-1zM22,4h1v1h-1zM24,4h1v1h-1zM26,4h1v1h-1zM28,4h1v1h-1zM29,4h1v1h-1zM30,4h1v1h-1zM32,4h1v1h-1zM0,5h1v1h-1zM6,5h1v1h-1zM9,5h1v1h-1zM14,5h1v1h-1zM15,5h1v1h-1zM16,5h1v1h-1zM17,5h1v1h-1zM18,5h1v1h-1zM21,5h1v1h-1zM26,5h1v1h-1zM32,5h1v1h-1zM0,6h1v1h-1zM1,6h1v1h-1zM2,6h1v1h-1zM3,6h1v1h-1zM4,6h1v1h-1zM5,6h1v1h-1zM6,6h1v1h-1zM8,6h1v1h-1zM10,6h1v1h-1zM12,6h1v1h-1zM14,6h1v1h-1zM16,6h1v1h-1zM18,6h1v1h-1zM20,6h1v1h-1zM22,6h1v1h-1zM24,6h1v1h-1zM26,6h1v1h-1zM27,6h1v1h-1zM28,6h1v1h-1zM29,6h1v1h-1zM30,6h1v1h-1zM31,6h1v1h-1zM32,6h1v1h-1zM8,7h1v1h-1zM9,7h1v1h-1zM10,7h1v1h-1zM11,7h1v1h-1zM12,7h1v1h-1zM15,7h1v1h-1zM16,7h1v1h-1zM17,7h1v1h-1zM19,7h1v1h-1zM23,7h1v1h-1zM0,8h1v1h-1zM2,8h1v1h-1zM3,8h1v1h-1zM5,8h1v1h-1zM6,8h1v1h-1zM7,8h1v1h-1zM11,8h1v1h-1zM14,8h1v1h-1zM15,8h1v1h-1zM16,8h1v1h-1zM17,8h1v1h-1zM18,8h1v1h-1zM21,8h1v1h-1zM26,8h1v1h-1zM29,8h1v1h-1zM31,8h1v1h-1zM32,8h1v1h-1zM0,9h1v1h-1zM1,9h1v1h-1zM4,9h1v1h-1zM5,9h1v1h-1zM7,9h1v1h-1zM9,9h1v1h-1zM12,9h1v1h-1zM13,9h1v1h-1zM14,9h1v1h-1zM16,9h1v1h-1zM17,9h1v1h-1zM18,9h1v1h-1zM19,9h1v1h-1zM20,9h1v1h-1zM22,9h1v1h-1zM23,9h1v1h-1zM26,9h1v1h-1zM27,9h1v1h-1zM29,9h1v1h-1zM30,9h1v1h-1zM31,9h1v1h-1zM32,9h1v1h-1zM1,10h1v1h-1zM2,10h1v1h-1zM5,10h1v1h-1zM6,10h1v1h-1zM12,10h1v1h-1zM13,10h1v1h-1zM16,10h1v1h-1zM18,10h1v1h-1zM23,10h1v1h-1zM25,10h1v1h-1zM26,10h1v1h-1zM27,10h1v1h-1zM28,10h1v1h-1zM29,10h1v1h-1zM31,10h1v1h-1zM32,10h1v1h-1zM0,11h1v1h-1zM2,11h1v1h-1zM3,11h1v1h-1zM4,11h1v1h-1zM7,11h1v1h-1zM8,11h1v1h-1zM9,11h1v1h-1zM10,11h1v1h-1zM16,11h1v1h-1zM17,11h1v1h-1zM19,11h1v1h-1zM23,11h1v1h-1zM24,11h1v1h-1zM25,11h1v1h-1zM27,11h1v1h-1zM29,11h1v1h-1zM32,11h1v1h-1zM0,12h1v1h-1zM1,12h1v1h-1zM2,12h1v1h-1zM6,12h1v1h-1zM7,12h1v1h-1zM11,12h1v1h-1zM14,12h1v1h-1zM16,12h1v1h-1zM20,12h1v1h-1zM23,12h1v1h-1zM25,12h1v1h-1zM28,12h1v1h-1zM29,12h1v1h-1zM31,12h1v1h-1zM32,12h1v1h-1zM0,13h1v1h-1zM1,13h1v1h-1zM2,13h1v1h-1zM8,13h1v1h-1zM9,13h1v1h-1zM10,13h1v1h-1zM12,13h1v1h-1zM14,13h1v1h-1zM17,13h1v1h-1zM20,13h1v1h-1zM24,13h1v1h-1zM27,13h1v1h-1zM31,13h1v1h-1zM2,14h1v1h-1zM4,14h1v1h-1zM6,14h1v1h-1zM7,14h1v1h-1zM11,14h1v1h-1zM12,14h1v1h-1zM13,14h1v1h-1zM17,14h1v1h-1zM19,14h1v1h-1zM20,14h1v1h-1zM21,14h1v1h-1zM22,14h1v1h-1zM24,14h1v1h-1zM26,14h1v1h-1zM27,14h1v1h-1zM1,15h1v1h-1zM2,15h1v1h-1zM7,15h1v1h-1zM11,15h1v1h-1zM13,15h1v1h-1zM14,15h1v1h-1zM15,15h1v1h-1zM21,15h1v1h-1zM22,15h1v1h-1zM24,15h1v1h-1zM25,15h1v1h-1zM26,15h1v1h-1zM28,15h1v1h-1zM29,15h1v1h-1zM30,15h1v1h-1zM0,16h1v1h-1zM2,16h1v1h-1zM4,16h1v1h-1zM5,16h1v1h-1zM6,16h1v1h-1zM7,16h1v1h-1zM9,16h1v1h-1zM11,16h1v1h-1zM13,16h1v1h-1zM14,16h1v1h-1zM18,16h1v1h-1zM20,16h1v1h-1zM21,16h1v1h-1zM22,16h1v1h-1zM23,16h1v1h-1zM25,16h1v1h-1zM26,16h1v1h-1zM28,16h1v1h-1zM30,16h1v1h-1zM0,17h1v1h-1zM3,17h1v1h-1zM5,17h1v1h-1zM8,17h1v1h-1zM12,17h1v1h-1zM13,17h1v1h-1zM14,17h1v1h-1zM15,17h1v1h-1zM20,17h1v1h-1zM21,17h1v1h-1zM23,17h1v1h-1zM26,17h1v1h-1zM28,17h1v1h-1zM29,17h1v1h-1zM31,17h1v1h-1zM32,17h1v1h-1zM0,18h1v1h-1zM1,18h1v1h-1zM2,18h1v1h-1zM3,18h1v1h-1zM6,18h1v1h-1zM7,18h1v1h-1zM8,18h1v1h-1zM9,18h1v1h-1zM11,18h1v1h-1zM13,18h1v1h-1zM15,18h1v1h-1zM18,18h1v1h-1zM22,18h1v1h-1zM25,18h1v1h-1zM26,18h1v1h-1zM27,18h1v1h-1zM28,18h1v1h-1zM30,18h1v1h-1zM31,18h1v1h-1zM3,19h1v1h-1zM4,19h1v1h-1zM12,19h1v1h-1zM15,19h1v1h-1zM17,19h1v1h-1zM18,19h1v1h-1zM19,19h1v1h-1zM20,19h1v1h-1zM22,19h1v1h-1zM24,19h1v1h-1zM25,19h1v1h-1zM28,19h1v1h-1zM32,19h1v1h-1zM0,20h1v1h-1zM1,20h1v1h-1zM3,20h1v1h-1zM4,20h1v1h-1zM5,20h1v1h-1zM6,20h1v1h-1zM8,20h1v1h-1zM9,20h1v1h-1zM10,20h1v1h-1zM11,20h1v1h-1zM16,20h1v1h-1zM19,20h1v1h-1zM22,20h1v1h-1zM29,20h1v1h-1zM30,20h1v1h-1zM31,20h1v1h-1zM32,20h1v1h-1zM0,21h1v1h-1zM1,21h1v1h-1zM9,21h1v1h-1zM14,21h1v1h-1zM15,21h1v1h-1zM16,21h1v1h-1zM17,21h1v1h-1zM20,21h1v1h-1zM21,21h1v1h-1zM23,21h1v1h-1zM26,21h1v1h-1zM30,21h1v1h-1zM32,21h1v1h-1zM2,22h1v1h-1zM3,22h1v1h-1zM5,22h1v1h-1zM6,22h1v1h-1zM7,22h1v1h-1zM9,22h1v1h-1zM10,22h1v1h-1zM11,22h1v1h-1zM14,22h1v1h-1zM15,22h1v1h-1zM18,22h1v1h-1zM19,22h1v1h-1zM20,22h1v1h-1zM22,22h1v1h-1zM23,22h1v1h-1zM25,22h1v1h-1zM26,22h1v1h-1zM30,22h1v1h-1zM31,22h1v1h-1zM32,22h1v1h-1zM1,23h1v1h-1zM8,23h1v1h-1zM11,23h1v1h-1zM13,23h1v1h-1zM14,23h1v1h-1zM15,23h1v1h-1zM18,23h1v1h-1zM20,23h1v1h-1zM22,23h1v1h-1zM23,23h1v1h-1zM26,23h1v1h-1zM29,23h1v1h-1zM32,23h1v1h-1zM0,24h1v1h-1zM3,24h1v1h-1zM4,24h1v1h-1zM6,24h1v1h-1zM7,24h1v1h-1zM8,24h1v1h-1zM12,24h1v1h-1zM14,24h1v1h-1zM17,24h1v1h-1zM19,24h1v1h-1zM20,24h1v1h-1zM22,24h1v1h-1zM24,24h1v1h-1zM25,24h1v1h-1zM26,24h1v1h-1zM27,24h1v1h-1zM28,24h1v1h-1zM29,24h1v1h-1zM31,24h1v1h-1zM32,24h1v1h-1zM8,25h1v1h-1zM9,25h1v1h-1zM10,25h1v1h-1zM14,25h1v1h-1zM15,25h1v1h-1zM16,25h1v1h-1zM19,25h1v1h-1zM21,25h1v1h-1zM24,25h1v1h-1zM28,25h1v1h-1zM29,25h1v1h-1zM0,26h1v1h-1zM1,26h1v1h-1zM2,26h1v1h-1zM3,26h1v1h-1zM4,26h1v1h-1zM5,26h1v1h-1zM6,26h1v1h-1zM8,26h1v1h-1zM9,26h1v1h-1zM10,26h1v1h-1zM11,26h1v1h-1zM14,26h1v1h-1zM17,26h1v1h-1zM18,26h1v1h-1zM19,26h1v1h-1zM20,26h1v1h-1zM21,26h1v1h-1zM23,26h1v1h-1zM24,26h1v1h-1zM26,26h1v1h-1zM28,26h1v1h-1zM0,27h1v1h-1zM6,27h1v1h-1zM8,27h1v1h-1zM10,27h1v1h-1zM13,27h1v1h-1zM14,27h1v1h-1zM16,27h1v1h-1zM17,27h1v1h-1zM18,27h1v1h-1zM19,27h1v1h-1zM20,27h1v1h-1zM23,27h1v1h-1zM24,27h1v1h-1zM28,27h1v1h-1zM29,27h1v1h-1zM30,27h1v1h-1zM31,27h1v1h-1zM32,27h1v1h-1zM0,28h1v1h-1zM2,28h1v1h-1zM3,28h1v1h-1zM4,28h1v1h-1zM6,28h1v1h-1zM10,28h1v1h-1zM12,28h1v1h-1zM15,28h1v1h-1zM16,28h1v1h-1zM17,28h1v1h-1zM18,28h1v1h-1zM22,28h1v1h-1zM23,28h1v1h-1zM24,28h1v1h-1zM25,28h1v1h-1zM26,28h1v1h-1zM27,28h1v1h-1zM28,28h1v1h-1zM30,28h1v1h-1zM32,28h1v1h-1zM0,29h1v1h-1zM2,29h1v1h-1zM3,29h1v1h-1zM4,29h1v1h-1zM6,29h1v1h-1zM8,29h1v1h-1zM9,29h1v1h-1zM10,29h1v1h-1zM13,29h1v1h-1zM16,29h1v1h-1zM17,29h1v1h-1zM19,29h1v1h-1zM22,29h1v1h-1zM23,29h1v1h-1zM24,29h1v1h-1zM27,29h1v1h-1zM31,29h1v1h-1zM32,29h1v1h-1zM0,30h1v1h-1zM2,30h1v1h-1zM3,30h1v1h-1zM4,30h1v1h-1zM6,30h1v1h-1zM8,30h1v1h-1zM9,30h1v1h-1zM10,30h1v1h-1zM11,30h1v1h-1zM13,30h1v1h-1zM14,30h1v1h-1zM15,30h1v1h-1zM16,30h1v1h-1zM20,30h1v1h-1zM21,30h1v1h-1zM23,30h1v1h-1zM24,30h1v1h-1zM25,30h1v1h-1zM26,30h1v1h-1zM27,30h1v1h-1zM30,30h1v1h-1zM0,31h1v1h-1zM6,31h1v1h-1zM9,31h1v1h-1zM11,31h1v1h-1zM12,31h1v1h-1zM17,31h1v1h-1zM18,31h1v1h-1zM20,31h1v1h-1zM22,31h1v1h-1zM24,31h1v1h-1zM25,31h1v1h-1zM26,31h1v1h-1zM27,31h1v1h-1zM28,31h1v1h-1zM32,31h1v1h-1zM0,32h1v1h-1zM1,32h1v1h-1zM2,32h1v1h-1zM3,32h1v1h-1zM4,32h1v1h-1zM5,32h1v1h-1zM6,32h1v1h-1zM8,32h1v1h-1zM9,32h1v1h-1zM11,32h1v1h-1zM12,32h1v1h-1zM13,32h1v1h-1zM14,32h1v1h-1zM16,32h1v1h-1zM17,32h1v1h-1zM19,32h1v1h-1zM21,32h1v1h-1zM23,32h1v1h-1zM26,32h1v1h-1zM28,32h1v1h-1zM30,32h1v1h-1z"/></svg></div>
+   <span class="handle">@BIG_SHOTSPHOTOGRAPHY</span>
+   <p class="small" data-i="scan">Scan with your phone camera</p>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="contact">
+ <div class="wrap">
+  <div class="head rv"><div><h2 data-i="cH">Talk to us</h2><p class="lead" data-i="cP">Call, WhatsApp or email. Share your date and venue and we will reply with availability.</p></div></div>
+  <div class="cgrid rv">
+   <a class="cc" href="tel:+917092410435"><span class="ic"><svg><use href="#i-phone"/></svg></span><span><small data-i="cCall">Call</small><b>70924 10435</b></span></a>
+   <a class="cc" href="https://wa.me/917092410435" id="waCard"><span class="ic"><svg><use href="#i-wa"/></svg></span><span><small>WhatsApp</small><b>+91 70924 10435</b></span></a>
+   <a class="cc" href="mailto:bigshotsphotograhi@gmail.com"><span class="ic"><svg><use href="#i-mail"/></svg></span><span><small data-i="cMail">Email</small><b>bigshotsphotograhi@<wbr>gmail.com</b></span></a>
+  </div>
+  <form class="enq rv" id="enq" autocomplete="on">
+   <h3 data-i="eH">Quick enquiry on WhatsApp</h3>
+   <label><span data-i="fName">Your name</span><input name="name" id="fName" autocomplete="name"></label>
+   <label><span data-i="fDate">Wedding date</span><input name="date" id="fDate" type="date" min="2026-01-01"></label>
+   <label><span data-i="fPlace">Venue / town</span><input name="place" id="fPlace"></label>
+   <label><span data-i="fPk">Package</span><select name="pk" id="fPk"></select></label>
+   <a class="btn solid" id="waSend" href="https://wa.me/917092410435"><svg><use href="#i-wa"/></svg><span data-i="send">Send on WhatsApp</span></a>
+   <p class="small" data-i="eNote">Opens WhatsApp with your details filled in. Nothing is sent until you press send there.</p>
+  </form>
+ </div>
+</section>
+
+<section class="band cta">
+ <svg class="leafbg x" viewBox="0 0 200 120" aria-hidden="true"><use href="#sprig"/></svg>
+ <svg class="leafbg y" viewBox="0 0 200 120" aria-hidden="true"><use href="#sprig"/></svg>
+ <h2 class="rv" data-i="final">Book your 2026 muhurtham dates now!</h2>
+ <div class="ctas">
+  <a class="btn light" href="tel:+917092410435"><svg><use href="#i-phone"/></svg>70924 10435</a>
+  <a class="btn line-light" href="https://wa.me/917092410435"><svg><use href="#i-wa"/></svg>WhatsApp</a>
+ </div>
+ <p class="note" data-i="neg">Prices negotiable based on date &amp; location</p>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <a class="logo" href="#home"><svg><use href="#lens"/></svg>BiG SHOTS <span style="font:400 22px/1 Script,cursive;margin-left:4px">Photography</span></a>
+  <p><a href="tel:+917092410435">70924 10435</a> · <a href="mailto:bigshotsphotograhi@gmail.com">bigshotsphotograhi@gmail.com</a> · <a href="https://www.instagram.com/big_shotsphotography/">@BIG_SHOTSPHOTOGRAPHY</a></p>
+  <p>© 2026 Big Shots Photography · <span data-i="place">Tamil Nadu, India</span></p>
+ </div>
+ <p class="credit"><span data-i="credit">Demo website by</span> Santhosh Kumar · <a href="tel:+918610006836">+91 86100 06836</a> · <a href="mailto:dev.santhosh.sandy@gmail.com">dev.santhosh.sandy@gmail.com</a></p>
+</footer>
+
+<nav class="mbar" id="mbar" aria-label="Quick actions">
+ <a href="tel:+917092410435"><svg><use href="#i-phone"/></svg><span data-i="cCall">Call</span></a>
+ <a href="https://wa.me/917092410435"><svg><use href="#i-wa"/></svg>WhatsApp</a>
+ <a href="#packages"><svg><use href="#i-pk"/></svg><span data-i="nPk">Packages</span></a>
+</nav>
+
+<dialog class="lb" id="lb" aria-label="Photo viewer">
+ <div class="lbx"><button type="button" id="lbPrev" aria-label="Previous">&#8592;</button><button type="button" id="lbNext" aria-label="Next">&#8594;</button><button type="button" id="lbClose" aria-label="Close">&#10005;</button></div>
+ <img id="lbImg" alt="">
+ <p id="lbCap"></p>
+</dialog>
+
+<script>
+{
+const T={
+en:{nWork:"Work",nPk:"Packages",nAdd:"Add-ons",nIg:"Instagram",nContact:"Contact",bookShort:"Book a date",pkHead:"Wedding Packages 2026",tagline:"Capturing moments, creating memories",bookCta:"Book your muhurtham date",seePk:"See the 5 packages",neg:"Prices negotiable based on date & location",phHero:"Placeholder: studio's hero photo",s1:"Traditional photo & video",s2:"Candid",s3:"Cinematic films",s4:"Drone",s5:"Pre wedding",workH:"Our work",workP:"Muhurtham, rituals, reception and the quiet in-between moments, photographed and filmed across Tamil Nadu.",workNote:"Frames below are placeholders, sized for the studio's own WebP photos.",pkP:"Five packages, from basic traditional coverage to the full premium day with pre wedding shoot.",askQuote:"Ask for your quote",cmpH:"Compare side by side",addH:"Add-ons available",addP:"Add any of these to a package for the reception or sangeet.",a1:"LED Wall",a1d:"A big screen so every guest sees the stage.",a2:"Selfie Booth",a2d:"Guests take their own photos through the evening.",a3:"360° Spin",a3d:"Slow-motion spinning video clips to share.",howH:"How booking works",st1:"Tell us your date",st1p:"Call or WhatsApp with your muhurtham date, venue and the functions you want covered.",st2:"Pick a package",st2p:"Choose one of the five packages and any add-ons. We help you match coverage to your events.",st3:"Confirm your quote",st3p:"Prices are negotiable based on date and location, so we agree the final price before blocking your date.",st4:"We capture, you relive",st4p:"After the wedding you receive your albums, pendrive and frames as listed in your package.",stNote:"Draft wording for the studio to confirm.",igH:"Follow our latest weddings",igP:"New shoots, reels and photo frames go up on Instagram first. Scan the code or tap to follow.",scan:"Scan with your phone camera",cH:"Talk to us",cP:"Call, WhatsApp or email. Share your date and venue and we will reply with availability.",cCall:"Call",cMail:"Email",eH:"Quick enquiry on WhatsApp",fName:"Your name",fDate:"Wedding date",fPlace:"Venue / town",fPk:"Package",send:"Send on WhatsApp",eNote:"Opens WhatsApp with your details filled in. Nothing is sent until you press send there.",final:"Book your 2026 muhurtham dates now!",place:"Tamil Nadu, India",credit:"Demo website by",
+ cov:"Coverage",del:"Deliverables",choose:"Book this package",feat:"Featured",ph:"Placeholder",undecided:"Not decided yet",row:"Included",
+ waHello:"Hello Big Shots Photography! I'd like to enquire about wedding coverage.",waName:"Name",waDate:"Date",waPlace:"Venue",waPk:"Package",
+ cats:["Muhurtham","Candid moments","Reception","Pre wedding","Rituals","Drone views","Portraits","Details"]},
+ta:{nWork:"படைப்புகள்",nPk:"பேக்கேஜ்கள்",nAdd:"கூடுதல்",nIg:"இன்ஸ்டாகிராம்",nContact:"தொடர்பு",bookShort:"தேதி பதிவு",pkHead:"திருமண பேக்கேஜ்கள் 2026",tagline:"தருணங்களைப் படம்பிடித்து, நினைவுகளை உருவாக்குகிறோம்",bookCta:"முகூர்த்த தேதியை பதிவு செய்யுங்கள்",seePk:"5 பேக்கேஜ்களைப் பாருங்கள்",neg:"தேதி மற்றும் இடத்தைப் பொறுத்து விலை பேசிக்கொள்ளலாம்",phHero:"மாதிரி: ஸ்டுடியோவின் முதன்மைப் படம்",s1:"பாரம்பரிய புகைப்படம் & வீடியோ",s2:"கேண்டிட்",s3:"சினிமாட்டிக் படங்கள்",s4:"ட்ரோன்",s5:"ப்ரீ-வெட்டிங்",workH:"எங்கள் படைப்புகள்",workP:"முகூர்த்தம், சடங்குகள், வரவேற்பு, இடையிலான அமைதியான தருணங்கள் — தமிழ்நாடு முழுவதும் படம்பிடிக்கிறோம்.",workNote:"கீழே உள்ளவை மாதிரி இடங்கள்; ஸ்டுடியோவின் சொந்த WebP புகைப்படங்களுக்கு தயார்.",pkP:"அடிப்படை பாரம்பரிய கவரேஜ் முதல் ப்ரீ-வெட்டிங் உடன் முழு பிரீமியம் நாள் வரை ஐந்து பேக்கேஜ்கள்.",askQuote:"விலை கேளுங்கள்",cmpH:"ஒப்பிட்டுப் பாருங்கள்",addH:"கூடுதல் சேவைகள்",addP:"வரவேற்பு அல்லது சங்கீத்துக்கு எந்த பேக்கேஜுடனும் சேர்க்கலாம்.",a1:"LED திரை",a1d:"எல்லா விருந்தினரும் மேடையைப் பார்க்க பெரிய திரை.",a2:"செல்ஃபி பூத்",a2d:"விருந்தினர்கள் தாங்களே புகைப்படம் எடுத்துக்கொள்ளலாம்.",a3:"360° ஸ்பின்",a3d:"பகிர்ந்துகொள்ள ஸ்லோ-மோஷன் சுழலும் வீடியோ.",howH:"முன்பதிவு எப்படி",st1:"உங்கள் தேதியைச் சொல்லுங்கள்",st1p:"முகூர்த்த தேதி, மண்டபம், கவர் செய்ய வேண்டிய நிகழ்வுகளுடன் அழைக்கவும் அல்லது வாட்ஸ்அப் செய்யவும்.",st2:"பேக்கேஜைத் தேர்ந்தெடுங்கள்",st2p:"ஐந்தில் ஒரு பேக்கேஜும் தேவையான கூடுதல் சேவைகளும் தேர்ந்தெடுங்கள்.",st3:"விலையை உறுதி செய்யுங்கள்",st3p:"தேதி, இடத்தைப் பொறுத்து விலை பேசிக்கொள்ளலாம்; இறுதி விலையை ஒப்புக்கொண்டு தேதியை உறுதிசெய்கிறோம்.",st4:"நாங்கள் படம்பிடிக்கிறோம்",st4p:"திருமணத்துக்குப் பிறகு உங்கள் பேக்கேஜில் உள்ளபடி ஆல்பம், பென்டிரைவ், ஃபிரேம்கள் கிடைக்கும்.",stNote:"ஸ்டுடியோ உறுதிசெய்ய வேண்டிய வரைவு உரை.",igH:"எங்கள் சமீபத்திய திருமணங்கள்",igP:"புதிய ஷூட்கள், ரீல்கள், ஃபிரேம்கள் முதலில் இன்ஸ்டாகிராமில். கோடை ஸ்கேன் செய்யுங்கள் அல்லது தட்டுங்கள்.",scan:"போன் கேமராவால் ஸ்கேன் செய்யுங்கள்",cH:"எங்களுடன் பேசுங்கள்",cP:"அழைக்கவும், வாட்ஸ்அப் அல்லது மின்னஞ்சல் செய்யவும். தேதியும் இடமும் சொன்னால் கிடைப்பதைத் தெரிவிப்போம்.",cCall:"அழைக்க",cMail:"மின்னஞ்சல்",eH:"வாட்ஸ்அப்பில் விரைவு விசாரணை",fName:"உங்கள் பெயர்",fDate:"திருமண தேதி",fPlace:"மண்டபம் / ஊர்",fPk:"பேக்கேஜ்",send:"வாட்ஸ்அப்பில் அனுப்பு",eNote:"உங்கள் விவரங்களுடன் வாட்ஸ்அப் திறக்கும். அங்கே அனுப்பு அழுத்தும் வரை எதுவும் அனுப்பப்படாது.",final:"உங்கள் 2026 முகூர்த்த தேதிகளை இப்போதே பதிவு செய்யுங்கள்!",place:"தமிழ்நாடு, இந்தியா",credit:"டெமோ இணையதளம்:",
+ cov:"கவரேஜ்",del:"உங்களுக்குக் கிடைப்பவை",choose:"இந்த பேக்கேஜ் வேண்டும்",feat:"சிறப்பு",ph:"மாதிரி",undecided:"இன்னும் முடிவு செய்யவில்லை",row:"அடங்கியவை",
+ waHello:"வணக்கம் Big Shots Photography! திருமண கவரேஜ் பற்றி விசாரிக்க விரும்புகிறேன்.",waName:"பெயர்",waDate:"தேதி",waPlace:"இடம்",waPk:"பேக்கேஜ்",
+ cats:["முகூர்த்தம்","கேண்டிட் தருணங்கள்","வரவேற்பு","ப்ரீ-வெட்டிங்","சடங்குகள்","ட்ரோன் காட்சிகள்","போர்ட்ரெய்ட்கள்","நுணுக்கங்கள்"]}};
+
+/* package data: English exactly as on the studio's 2026 poster */
+const P=[
+{no:["Package One","பேக்கேஜ் 1"],price:"₹35,000",name:["Basic Traditional","அடிப்படை பாரம்பரியம்"],
+ cov:[["Traditional Photography – 1","பாரம்பரிய புகைப்படம் – 1"],["Traditional Videography – 1","பாரம்பரிய வீடியோ – 1"]],
+ del:[["Album with Bag – 40 Sheets – 1","பையுடன் ஆல்பம் – 40 ஷீட்கள் – 1"],["Pendrive – Edited Videos + Photo Soft Copies – 1","பென்டிரைவ் – எடிட் செய்த வீடியோக்கள் + புகைப்பட சாஃப்ட் காப்பிகள் – 1"],["Photo Frame – 1","புகைப்பட ஃபிரேம் – 1"],["Calendar – 1","காலண்டர் – 1"]]},
+{no:["Package Two","பேக்கேஜ் 2"],price:"₹60,000",name:["Traditional + Candid","பாரம்பரியம் + கேண்டிட்"],
+ cov:[["Traditional Photo – 1","பாரம்பரிய புகைப்படம் – 1"],["Traditional Video – 1","பாரம்பரிய வீடியோ – 1"],["Candid (Photo/Video) – 1","கேண்டிட் (புகைப்படம்/வீடியோ) – 1"]],
+ del:[["Album with Bag – 40 Pages – 1","பையுடன் ஆல்பம் – 40 பக்கங்கள் – 1"],["Candid Album – 1","கேண்டிட் ஆல்பம் – 1"],["Pendrive – Edited Videos + Photos – 1","பென்டிரைவ் – எடிட் செய்த வீடியோக்கள் + புகைப்படங்கள் – 1"],["Photo Frame – 2","புகைப்பட ஃபிரேம் – 2"],["Calendar – 1","காலண்டர் – 1"]]},
+{no:["Package Three","பேக்கேஜ் 3"],price:"₹80,000",name:["Full Candid Coverage","முழு கேண்டிட் கவரேஜ்"],
+ cov:[["Traditional Photo – 1","பாரம்பரிய புகைப்படம் – 1"],["Traditional Video – 1","பாரம்பரிய வீடியோ – 1"],["Candid Photo – 1","கேண்டிட் புகைப்படம் – 1"],["Candid Video – 1","கேண்டிட் வீடியோ – 1"]],
+ del:[["Album with Bag – 40 Sheets – 1","பையுடன் ஆல்பம் – 40 ஷீட்கள் – 1"],["Candid Album – 1","கேண்டிட் ஆல்பம் – 1"],["Pendrive – Edited Traditional Video + cinematic video – 1 + Photos – 1","பென்டிரைவ் – எடிட் செய்த பாரம்பரிய வீடியோ + சினிமாட்டிக் வீடியோ – 1 + புகைப்படங்கள் – 1"],["Photo Frame – 2","புகைப்பட ஃபிரேம் – 2"],["Calendar – 1","காலண்டர் – 1"]]},
+{no:["Package Four","பேக்கேஜ் 4"],price:"₹1,00,000",name:["Cinematic + Drone","சினிமாட்டிக் + ட்ரோன்"],
+ cov:[["Traditional Photo – 1","பாரம்பரிய புகைப்படம் – 1"],["Traditional Video – 1","பாரம்பரிய வீடியோ – 1"],["Candid Photo – 1","கேண்டிட் புகைப்படம் – 1"],["Candid Video – 1","கேண்டிட் வீடியோ – 1"],["Drone – 1","ட்ரோன் – 1"],["LED Wall – 1","LED திரை – 1"]],
+ del:[["Album – 3 (Jewel Box)","ஆல்பம் – 3 (ஜுவல் பாக்ஸ்)"],["Pendrive – (Edited Traditional Video – 1 + cinematic video – 1 + Photos soft copies)","பென்டிரைவ் – (எடிட் செய்த பாரம்பரிய வீடியோ – 1 + சினிமாட்டிக் வீடியோ – 1 + புகைப்பட சாஃப்ட் காப்பிகள்)"],["Photo Frame – 2","புகைப்பட ஃபிரேம் – 2"],["Calendar – 1","காலண்டர் – 1"]]},
+{no:["Package Five","பேக்கேஜ் 5"],price:"₹1,30,000",star:1,name:["Premium + Pre Wedding","பிரீமியம் + ப்ரீ-வெட்டிங்"],
+ cov:[["Traditional Photo – 1","பாரம்பரிய புகைப்படம் – 1"],["Traditional Video – 1","பாரம்பரிய வீடியோ – 1"],["Candid Photo – 1","கேண்டிட் புகைப்படம் – 1"],["Candid Video – 1","கேண்டிட் வீடியோ – 1"],["Drone – 1","ட்ரோன் – 1"],["LED Wall – 1","LED திரை – 1"],["Pre Wedding (Photo + Video)","ப்ரீ-வெட்டிங் (புகைப்படம் + வீடியோ)"]],
+ del:[["Album – 3 (Jewel Box)","ஆல்பம் – 3 (ஜுவல் பாக்ஸ்)"],["Pendrive – (Edited Traditional Video + cinematic videos – 2 + Photos soft copies)","பென்டிரைவ் – (எடிட் செய்த பாரம்பரிய வீடியோ + சினிமாட்டிக் வீடியோக்கள் – 2 + புகைப்பட சாஃப்ட் காப்பிகள்)"]]}];
+
+/* comparison rows; cells are taken from the poster lists above */
+const R=[
+[["Traditional photo","பாரம்பரிய புகைப்படம்"],["1","1","1","1","1"]],
+[["Traditional video","பாரம்பரிய வீடியோ"],["1","1","1","1","1"]],
+[["Candid photo","கேண்டிட் புகைப்படம்"],["",["1 (Photo/Video)","1 (புகைப்படம்/வீடியோ)"],"1","1","1"]],
+[["Candid video","கேண்டிட் வீடியோ"],["",["(combined above)","(மேலே சேர்த்து)"],"1","1","1"]],
+[["Drone","ட்ரோன்"],["","","","1","1"]],
+[["LED Wall","LED திரை"],["","","","1","1"]],
+[["Pre Wedding (Photo + Video)","ப்ரீ-வெட்டிங் (புகைப்படம் + வீடியோ)"],["","","","","✓"]],
+[["Album","ஆல்பம்"],[["With Bag – 40 Sheets","பையுடன் – 40 ஷீட்கள்"],["With Bag – 40 Pages","பையுடன் – 40 பக்கங்கள்"],["With Bag – 40 Sheets","பையுடன் – 40 ஷீட்கள்"],["3 (Jewel Box)","3 (ஜுவல் பாக்ஸ்)"],["3 (Jewel Box)","3 (ஜுவல் பாக்ஸ்)"]]],
+[["Candid Album","கேண்டிட் ஆல்பம்"],["","1","1","",""]],
+[["Cinematic video on pendrive","பென்டிரைவில் சினிமாட்டிக் வீடியோ"],["","","1","1","2"]],
+[["Photo Frame","புகைப்பட ஃபிரேம்"],["1","2","2","2",""]],
+[["Calendar","காலண்டர்"],["1","1","1","1",""]]];
+
+const G=[["ph-01",900,1125],["ph-02",1200,800],["ph-04",1200,800],["ph-03",900,1125],["ph-05",900,1125],["ph-07",900,1125],["ph-06",1200,800],["ph-08",1200,800]];
+const root=document.documentElement;
+root.classList.add("js");
+let L="en";
+try{const s=localStorage.getItem("bs-lang");if(s==="ta")L="ta"}catch(e){}
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const pick=v=>Array.isArray(v)?v[L==="ta"?1:0]:v;
+const t=k=>T[L][k];
+
+function renderCards(){
+ document.getElementById("cards").innerHTML=P.map((p,i)=>`<article class="card${p.star?" star":""}" aria-label="${esc(pick(p.no))}">
+  ${p.star?`<span class="badge"><svg><use href="#i-star"/></svg>${esc(t("feat"))}</span>`:""}
+  <span class="no">${esc(pick(p.no))}</span><h3>${esc(pick(p.name))}</h3>
+  <div class="price">${esc(p.price)}</div>
+  <h4>${esc(t("cov"))}</h4><ul>${p.cov.map(c=>`<li>${esc(pick(c))}</li>`).join("")}</ul>
+  <h4>${esc(t("del"))}</h4><ul>${p.del.map(c=>`<li>${esc(pick(c))}</li>`).join("")}</ul>
+  <div class="sp"></div>
+  <a class="btn ${p.star?"":"ghost"}" href="#contact" data-pk="${i}">${esc(t("choose"))}</a></article>`).join("");
+}
+function renderTable(){
+ const head=`<thead><tr><th scope="col">${esc(t("row"))}</th>${P.map((p,i)=>`<th scope="col" class="${p.star?"s5":""}">${esc(pick(p.no))}${p.star?" ★":""}<span>${esc(p.price)}</span></th>`).join("")}</tr></thead>`;
+ const body=R.map(r=>`<tr><th scope="row">${esc(pick(r[0]))}</th>${r[1].map((c,i)=>{const v=pick(c);return `<td class="${i===4?"s5 ":""}${v?"yes":"no"}">${v?esc(v):"—"}</td>`}).join("")}</tr>`).join("");
+ document.getElementById("cmp").innerHTML=head+"<tbody>"+body+"</tbody>";
+}
+function renderGallery(){
+ document.getElementById("gal").innerHTML=G.map((g,i)=>`<figure class="${g[2]>g[1]?"tall":""}"><img src="img/${g[0]}.webp" width="${g[1]}" height="${g[2]}" alt="${esc(t("ph")+": "+T[L].cats[i])}" loading="lazy" decoding="async"><figcaption>${esc(T[L].cats[i])}</figcaption><span class="ph">${esc(t("ph"))}</span><button type="button" data-g="${i}" aria-label="${esc(T[L].cats[i])}"></button></figure>`).join("");
+}
+function renderSelect(){
+ const sel=document.getElementById("fPk"),cur=sel.value;
+ sel.innerHTML=`<option value="">${esc(t("undecided"))}</option>`+P.map((p,i)=>`<option value="${i}">${esc(pick(p.no)+" – "+p.price)}</option>`).join("");
+ sel.value=cur;
+}
+function waLink(){
+ const f=id=>document.getElementById(id).value.trim();
+ const lines=[t("waHello")];
+ if(f("fName"))lines.push(t("waName")+": "+f("fName"));
+ if(f("fDate"))lines.push(t("waDate")+": "+f("fDate"));
+ if(f("fPlace"))lines.push(t("waPlace")+": "+f("fPlace"));
+ const k=f("fPk");if(k!=="")lines.push(t("waPk")+": "+P[k].no[0]+" ("+P[k].price+")");
+ const url="https://wa.me/917092410435?text="+encodeURIComponent(lines.join("\n"));
+ document.getElementById("waSend").href=url;
+ const base="https://wa.me/917092410435?text="+encodeURIComponent(t("waHello"));
+ document.getElementById("waCard").href=base;document.getElementById("waNeg").href=base;
+ document.querySelectorAll('.mbar a[href^="https://wa.me"],.cta a[href^="https://wa.me"]').forEach(a=>a.href=base);
+}
+function apply(){
+ root.lang=L;
+ document.querySelectorAll("[data-i]").forEach(el=>{const v=T[L][el.dataset.i];if(v!=null)el.textContent=v});
+ document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.l===L)));
+ renderCards();renderTable();renderGallery();renderSelect();waLink();observe();
+}
+document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>{L=b.dataset.l;try{localStorage.setItem("bs-lang",L)}catch(e){}apply()}));
+
+/* package card -> preselect in enquiry */
+document.getElementById("cards").addEventListener("click",e=>{const a=e.target.closest("[data-pk]");if(a){document.getElementById("fPk").value=a.dataset.pk;waLink()}});
+document.getElementById("enq").addEventListener("input",waLink);
+document.getElementById("enq").addEventListener("submit",e=>e.preventDefault());
+
+/* carousel buttons */
+const cards=document.getElementById("cards");
+const step=d=>{const c=cards.querySelector(".card");if(c)cards.scrollBy({left:d*(c.offsetWidth+14),behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})};
+document.getElementById("prev").addEventListener("click",()=>step(-1));
+document.getElementById("next").addEventListener("click",()=>step(1));
+cards.addEventListener("keydown",e=>{if(e.key==="ArrowRight"){e.preventDefault();step(1)}if(e.key==="ArrowLeft"){e.preventDefault();step(-1)}});
+
+/* lightbox */
+const lb=document.getElementById("lb");let gi=0;
+const show=i=>{gi=(i+G.length)%G.length;const im=document.getElementById("lbImg");im.src="img/"+G[gi][0]+".webp";im.alt=t("ph")+": "+T[L].cats[gi];document.getElementById("lbCap").textContent=T[L].cats[gi]+" · "+t("ph")};
+document.getElementById("gal").addEventListener("click",e=>{const b=e.target.closest("[data-g]");if(!b)return;show(+b.dataset.g);try{lb.showModal()}catch(err){}});
+document.getElementById("lbClose").addEventListener("click",()=>lb.close());
+document.getElementById("lbPrev").addEventListener("click",()=>show(gi-1));
+document.getElementById("lbNext").addEventListener("click",()=>show(gi+1));
+lb.addEventListener("click",e=>{if(e.target===lb)lb.close()});
+lb.addEventListener("keydown",e=>{if(e.key==="ArrowRight")show(gi+1);if(e.key==="ArrowLeft")show(gi-1)});
+
+/* reveal on scroll */
+const io="IntersectionObserver" in window?new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add("in");io.unobserve(en.target)}}),{rootMargin:"0px 0px -8% 0px",threshold:.08}):null;
+function observe(){document.querySelectorAll(".rv:not(.in)").forEach(el=>io?io.observe(el):el.classList.add("in"))}
+
+/* header border + mobile bar */
+const top=document.getElementById("top"),mbar=document.getElementById("mbar");
+const onScroll=()=>{const y=scrollY;top.classList.toggle("scrolled",y>8);mbar.classList.toggle("on",y>innerHeight*.6)};
+addEventListener("scroll",onScroll,{passive:true});onScroll();
+
+/* splash: once per visit, tap to skip */
+const sp=document.getElementById("splash");
+let seen=false;try{seen=sessionStorage.getItem("bs-splash")==="1";sessionStorage.setItem("bs-splash","1")}catch(e){}
+if(seen)sp.classList.add("gone");
+sp.addEventListener("click",()=>sp.classList.add("gone"));
+sp.addEventListener("animationend",e=>{if(e.animationName==="splashOut")sp.classList.add("gone")});
+
+apply();
+}
+</script>
+</body>
+</html>
