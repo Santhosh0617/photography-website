@@ -166,6 +166,42 @@ html[lang=ta] .hero .h-xl{font-size:clamp(28px,4vw,54px)}
 @media(max-width:900px){.closer{grid-template-columns:1fr}.cl-art2{order:-1}.cl-info{left:34%}}
 @media(max-width:520px){.cl-info .cap{font-size:14px}.cl-pk small{display:none}.cl-pk span{padding:6px 7px;font-size:11px}}
 
+/* ---------- closer look carousel ---------- */
+.clhead{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:26px}
+.clnav{display:flex;gap:10px}
+.clnav button{width:44px;height:44px;border-radius:50%;border:0;background:#e8e8ed;color:#1d1d1f;cursor:pointer;display:grid;place-items:center;transition:background .2s,transform .2s}
+.clnav button:hover{background:#d2d2d7}.clnav button:active{transform:scale(.94)}
+.clnav svg{width:18px;height:18px}
+.cltrack .clc{flex:0 0 min(86vw,1040px);scroll-snap-align:center;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);background:#fff;border-radius:30px;overflow:hidden;opacity:.4;transform:scale(.95);transition:opacity .6s var(--ease),transform .7s var(--out),box-shadow .6s;cursor:pointer}
+.cltrack .clc.on{opacity:1;transform:none;box-shadow:0 30px 60px -36px rgba(0,0,0,.35);cursor:default}
+.clv{position:relative;min-height:460px;background:#1d1d1f;overflow:hidden}
+.clv img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.1);transition:transform 6s linear}
+.clc.on .clv img{transform:scale(1)}
+.clv::after{content:"";position:absolute;inset:50% 0 0 0;background:linear-gradient(rgba(0,0,0,0),rgba(0,0,0,.7));pointer-events:none}
+.clv .ph{position:absolute;right:16px;top:16px;z-index:2}
+.clv canvas{position:absolute;left:-4%;bottom:-6%;width:46%;aspect-ratio:1;z-index:2;filter:drop-shadow(0 16px 22px rgba(0,0,0,.45))}
+.clv .cap{position:absolute;left:42%;right:18px;bottom:20px;z-index:2;margin:0;color:#fff;font-weight:600;font-size:clamp(14px,1.3vw,17px);text-shadow:0 1px 12px rgba(0,0,0,.5)}
+.clb{padding:clamp(24px,3.4vw,44px);display:flex;flex-direction:column;justify-content:center}
+.clb .no{font:700 13px/1 var(--sans);letter-spacing:.12em;color:var(--gold);margin:0 0 12px}
+.clb h3{font-size:clamp(26px,2.8vw,38px);line-height:1.08;margin:0 0 12px}
+html[lang=ta] .clb h3{font-size:clamp(22px,2.2vw,30px)}
+.clb .ds{margin:0;color:var(--mute);font-size:17px;line-height:1.45}
+.clb .ds b{color:var(--ink)}
+.clb ul{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:9px}
+.clb li{display:flex;gap:10px;align-items:flex-start;font-size:15px;line-height:1.4;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .6s var(--out)}
+.clc.on .clb li{opacity:1;transform:none}
+.clc.on .clb li:nth-child(2){transition-delay:.12s}.clc.on .clb li:nth-child(3){transition-delay:.24s}
+.clb li svg{flex:none;width:18px;height:18px;color:var(--green);margin-top:1px}
+.clb .pk{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:22px;padding-top:18px;border-top:1px solid var(--line)}
+.clb .pk small{font-size:12.5px;color:var(--soft);margin-right:4px;font-weight:600}
+.clb .pk span{font:700 12px/1 var(--sans);padding:8px 10px;border-radius:980px;background:#f5f5f7;color:#c7c7cc}
+.clb .pk span.y{background:var(--green);color:#fff}
+.clc.on .clb .pk span.y{animation:pkpop .5s var(--out) both}
+.clc.on .clb .pk span.y:nth-of-type(2){animation-delay:.06s}.clc.on .clb .pk span.y:nth-of-type(3){animation-delay:.12s}.clc.on .clb .pk span.y:nth-of-type(4){animation-delay:.18s}.clc.on .clb .pk span.y:nth-of-type(5){animation-delay:.24s}
+@keyframes pkpop{from{transform:scale(.6);opacity:0}}
+@media(max-width:760px){.cltrack .clc{grid-template-columns:1fr}.clv{min-height:0;aspect-ratio:4/3}.clv canvas{width:38%}.clv .cap{left:36%}.clnav{display:none}}
+@media(prefers-reduced-motion:reduce){.cltrack .clc,.clb li,.clv img{transition:none;transform:none}.clb li{opacity:1}}
+
 /* ---------- reception (dark, animated) ---------- */
 #reception{background:#000;color:#f5f5f7}
 #reception .lede{color:#a1a1a6}
@@ -545,14 +581,13 @@ img,video{-webkit-touch-callout:none}
 </section>
 
 <section class="sec gray" id="closer">
- <div class="wrap">
-  <h2 class="h-m rv" data-ta="அருகில் பாருங்கள்.">Take a closer look.</h2>
-  <p class="lede rv" style="margin-top:10px" data-ta="ஒவ்வொரு கவரேஜும், அது எந்த பேக்கேஜில் உள்ளது என்பதும்.">Every kind of coverage, and the packages it comes in.</p>
-  <div class="closer rv">
-   <div class="chips" id="chips"></div>
-   <div class="cl-art2"><div class="cl-photo"><img id="clPh" class="sw" alt="Sample photo" decoding="async"><span class="ph" data-ta="மாதிரிப் படம்">Sample photo</span><div class="cl-info"><p class="cap" id="clCap"></p><div class="cl-pk" id="clPk"></div></div></div><canvas id="clLens" aria-hidden="true"></canvas></div>
-  </div>
+ <div class="wrap clhead">
+  <div><h2 class="h-m rv" data-ta="அருகில் பாருங்கள்.">Take a closer look.</h2>
+  <p class="lede rv" style="margin-top:10px" data-ta="ஒவ்வொரு கவரேஜும், அது எந்த பேக்கேஜில் உள்ளது என்பதும்.">Every kind of coverage, and the packages it comes in.</p></div>
+  <div class="clnav rv"><button type="button" id="clPrev" aria-label="Previous"><svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M15 5l-7 7 7 7"/></svg></button><button type="button" id="clNext" aria-label="Next"><svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg></button></div>
  </div>
+ <div class="track cltrack" id="clTrack" aria-roledescription="carousel" aria-label="Coverage"></div>
+ <div class="mc"><div class="dots" id="clDots" role="tablist" aria-label="Choose coverage"></div><button class="pp" id="clPP" type="button" aria-label="Pause"><svg><use href="#i-pause"/></svg></button></div>
 </section>
 
 <section class="focus" id="focus" aria-label="Every frame, in focus">
@@ -831,21 +866,30 @@ function drawHero(t){const [c,w,h]=fit(hCv);c.clearRect(0,0,w,h);const p=clamp(s
  drawLens(c,w/2,h*.5+Math.sin(t/900)*R*.03*(RM?0:1)-p*R*.2,R*(1-p*.15),{yaw:.55*(1-p)+.05*Math.sin(t/1700)*(RM?0:1),ap:.55+.35*p})}
 
 /* closer look */
-const clCv=$('#clLens');let clCur={yaw:.6,ap:.2},clTo={...CL[0].l},clIdx=0,clT0=performance.now(),clHover=false,clVis=false;const CLD=5500;
-function drawCloser(){const [c,w,h]=fit(clCv);c.clearRect(0,0,w,h);clCur.yaw+=(clTo.yaw-clCur.yaw)*.08;clCur.ap+=(clTo.ap-clCur.ap)*.08;drawLens(c,w/2,h/2,w*.36,clCur)}
+let clIdx=0,clT0=performance.now(),clPlay=!RM,clVis=false;const CLD=6000;const clS=CL.map(()=>({yaw:.9,ap:.1}));
 function renderChips(){
- $('#chips').innerHTML=CL.map((x,i)=>`<button class="chip" type="button" aria-expanded="${i===clIdx}" data-i="${i}"><span class="t"><i aria-hidden="true"></i>${esc(T(x.t[0],x.t[1]))}</span><span class="d"><div>${T(x.d[0],x.d[1])}<ul>${x.b.map(q=>`<li>${esc(T(q[0],q[1]))}</li>`).join('')}</ul></div></span><span class="bar" aria-hidden="true"><i></i></span></button>`).join('');
- const it=CL[clIdx];$('#clCap').textContent=T(it.c[0],it.c[1]);
- $('#clPk').innerHTML=`<small>${T('Included in','அடங்கியவை')}</small>`+[1,2,3,4,5].map(n=>`<span class="${it.k.includes(n)?'on':''}" title="Package ${n}">P${n}</span>`).join('');
- setClPh();
+ $('#clTrack').innerHTML=CL.map((x,i)=>`<article class="clc${i===clIdx?' on':''}" data-i="${i}" aria-label="${i+1} / ${CL.length}"><div class="clv"><img src="${PXU(x.ph,960)}" srcset="${PXU(x.ph,960)} 960w, ${PXU(x.ph,1400)} 1400w" sizes="(max-width:760px) 86vw, 560px" alt="${T('Sample photo','மாதிரிப் படம்')}" loading="${i?'lazy':'eager'}" decoding="async"><span class="ph">${T('Sample photo','மாதிரிப் படம்')}</span><canvas aria-hidden="true"></canvas><p class="cap">${esc(T(x.c[0],x.c[1]))}</p></div>
+  <div class="clb"><p class="no">${String(i+1).padStart(2,'0')} / ${String(CL.length).padStart(2,'0')}</p><h3>${esc(T(x.t[0],x.t[1]))}</h3><p class="ds">${T(x.d[0],x.d[1])}</p><ul>${x.b.map(q=>`<li><svg aria-hidden="true"><use href="#i-chk"/></svg><span>${esc(T(q[0],q[1]))}</span></li>`).join('')}</ul>
+  <div class="pk"><small>${T('Included in','அடங்கியவை')}</small>${[1,2,3,4,5].map(n=>`<span class="${x.k.includes(n)?'y':''}" title="Package ${n}">P${n}</span>`).join('')}</div></div></article>`).join('');
+ $('#clDots').innerHTML=CL.map((x,i)=>`<button type="button" role="tab" aria-selected="${i===clIdx}" aria-label="${esc(T(x.t[0],x.t[1]))}" class="${i===clIdx?'on':''}"><i></i></button>`).join('');
+ requestAnimationFrame(()=>goCL(clIdx,false,true));
 }
-function setClPh(){const el=$('#clPh'),u=PXU(CL[clIdx].ph,960);if(el.dataset.u===u)return;el.dataset.u=u;el.classList.add('sw');el.classList.remove('on');setTimeout(()=>{el.onload=()=>{el.classList.remove('sw');requestAnimationFrame(()=>el.classList.add('on'))};el.src=u},RM?0:300)}
-function goCL(i){clIdx=(i+CL.length)%CL.length;clTo={...CL[clIdx].l};clT0=performance.now();renderChips()}
-$('.closer').addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')clHover=true});
-$('.closer').addEventListener('pointerleave',()=>{clHover=false});
-new IntersectionObserver(e=>{clVis=e[0].isIntersecting;if(clVis)clT0=performance.now()-((+($('.chip[aria-expanded=true] .bar i')?.style.getPropertyValue('--f'))||0)*CLD)},{threshold:.35}).observe($('.closer'));
-function tickCL(){if(RM||!clVis)return;const bar=$('.chip[aria-expanded=true] .bar i');if(clHover){clT0=performance.now()-(+(bar?.style.getPropertyValue('--f'))||0)*CLD;return}const f=clamp((performance.now()-clT0)/CLD);if(bar)bar.style.setProperty('--f',f.toFixed(4));if(f>=1)goCL(clIdx+1)}
-$('#chips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;goCL(+b.dataset.i)});
+function markCL(){$$('#clTrack .clc').forEach((x,k)=>x.classList.toggle('on',k===clIdx));$$('#clDots button').forEach((b,k)=>{b.classList.toggle('on',k===clIdx);b.setAttribute('aria-selected',k===clIdx)})}
+function goCL(i,user,instant){clIdx=(i+CL.length)%CL.length;clT0=performance.now();const c=$$('#clTrack .clc')[clIdx],tr=$('#clTrack');if(c)tr.scrollTo({left:c.offsetLeft-(tr.clientWidth-c.clientWidth)/2,behavior:RM||instant?'auto':'smooth'});markCL();if(user)setCLPlay(false)}
+function setCLPlay(v){clPlay=v;$('#clPP').innerHTML=`<svg><use href="#i-${v?'pause':'play'}"/></svg>`;$('#clPP').setAttribute('aria-label',v?T('Pause','இடைநிறுத்து'):T('Play','இயக்கு'));clT0=performance.now()}
+$('#clDots').addEventListener('click',e=>{const b=e.target.closest('button');if(b)goCL([...b.parentNode.children].indexOf(b),true)});
+$('#clPP').addEventListener('click',()=>setCLPlay(!clPlay));
+$('#clPrev').addEventListener('click',()=>goCL(clIdx-1,true));
+$('#clNext').addEventListener('click',()=>goCL(clIdx+1,true));
+$('#clTrack').addEventListener('click',e=>{const c=e.target.closest('.clc');if(c&&+c.dataset.i!==clIdx)goCL(+c.dataset.i,true)});
+let clScT;$('#clTrack').addEventListener('scroll',()=>{clearTimeout(clScT);clScT=setTimeout(()=>{const tr=$('#clTrack'),mid=tr.scrollLeft+tr.clientWidth/2;let best=0,bd=1e9;$$('#clTrack .clc').forEach((c,k)=>{const d=Math.abs(c.offsetLeft+c.clientWidth/2-mid);if(d<bd){bd=d;best=k}});if(best!==clIdx){clIdx=best;clT0=performance.now();markCL()}},120)},{passive:true});
+new IntersectionObserver(e=>{clVis=e[0].isIntersecting;if(clVis)clT0=performance.now()},{threshold:.4}).observe($('#clTrack'));
+function drawCL(t){
+ if(clPlay&&clVis){const f=clamp((performance.now()-clT0)/CLD);const d=$('#clDots button.on i');if(d)d.style.setProperty('--f',f);if(f>=1)goCL(clIdx+1)}
+ if(!inView($('#clTrack')))return;
+ $$('#clTrack .clc').forEach((card,i)=>{const cv=card.querySelector('canvas');if(!cv)return;const r=cv.getBoundingClientRect();if(r.right<0||r.left>innerWidth)return;const S=clS[i],on=i===clIdx,tg=on?CL[i].l:{yaw:.85,ap:.08};
+  S.yaw+=((tg.yaw+(on&&!RM?.05*Math.sin(t/1500):0))-S.yaw)*(RM?1:.06);S.ap+=(tg.ap-S.ap)*(RM?1:.06);const [c,w,h]=fit(cv);c.clearRect(0,0,w,h);drawLens(c,w/2,h/2,w*.4,S)});
+}
 
 /* pinned focus scene */
 const fs=$('#focus'),fCv=$('#focusLens'),lines=$$('#focus .line'),fin=$('#focus .final');
@@ -935,7 +979,7 @@ $('#copy').addEventListener('click',async()=>{const b=$('#copy');try{await navig
 
 /* language */
 $$('[data-ta]').forEach(el=>el.dataset.en=el.innerHTML);
-function applyLang(){document.documentElement.lang=L;$$('[data-ta]').forEach(el=>{if(L==='ta')el.textContent=el.dataset.ta;else el.innerHTML=el.dataset.en});$('#lang').textContent=L==='ta'?'English':'தமிழ்';renderChips();renderCompare();renderPX();renderHL();renderSeg();upd();setPlay(playing);requestAnimationFrame(()=>goHL(hlI))}
+function applyLang(){document.documentElement.lang=L;$$('[data-ta]').forEach(el=>{if(L==='ta')el.textContent=el.dataset.ta;else el.innerHTML=el.dataset.en});$('#lang').textContent=L==='ta'?'English':'தமிழ்';renderChips();setCLPlay(clPlay);renderCompare();renderPX();renderHL();renderSeg();upd();setPlay(playing);requestAnimationFrame(()=>goHL(hlI))}
 $('#lang').addEventListener('click',()=>{L=L==='ta'?'en':'ta';try{localStorage.setItem('bs5-lang',L)}catch(e){}applyLang()});
 
 /* reveal + nav highlight */
@@ -947,8 +991,7 @@ function navOn(){let cur='#top';for(const a of $$('.ln nav a')){const s=$(a.getA
 let hlVis=false;new IntersectionObserver(e=>hlVis=e[0].isIntersecting,{threshold:.3}).observe($('#track'));
 function loop(t){
  if(inView(hCv))drawHero(t);
- if(inView(clCv))drawCloser();
- tickCL();
+ drawCL(t);
  if(!RM&&inView(fs))drawFocus(t);
  if(inView($('#cmp')))drawMinis(t);
  if(inView($('#pxLens')))drawPX(t);
