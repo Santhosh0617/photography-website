@@ -119,7 +119,7 @@ html[lang=ta] .hero .h-xl{font-size:clamp(28px,4vw,54px)}
 .pp svg{width:18px;height:18px}
 
 /* ---------- closer look ---------- */
-.closer{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:30px;align-items:center;background:#fff;border-radius:32px;padding:clamp(20px,3vw,40px);margin-top:32px}
+.closer{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:30px;align-items:center;background:#fff;border-radius:32px;padding:clamp(20px,3vw,40px);margin-top:32px}
 .gray .closer{background:#fff}
 @media(max-width:900px){.closer{grid-template-columns:1fr;min-height:0}}
 .chips{display:flex;flex-direction:column;align-items:flex-start;gap:12px}
@@ -140,6 +140,89 @@ html[lang=ta] .hero .h-xl{font-size:clamp(28px,4vw,54px)}
 .cl-ph{position:absolute;right:0;top:6%;width:34%;aspect-ratio:4/5;object-fit:cover;border-radius:20px;box-shadow:0 24px 50px -22px rgba(0,0,0,.55);transition:opacity .35s,transform .6s var(--out)}
 .cl-ph.sw{opacity:0;transform:translateY(12px) scale(.97)}
 @media(max-width:600px){.cl-ph{width:38%;top:2%}.cl-cap{font-size:12.5px}}
+
+/* ---------- closer look v2 ---------- */
+.chip{position:relative}
+.chip .d ul{margin:10px 0 0;padding:0;list-style:none;display:grid;gap:6px}
+.chip .d li{display:flex;gap:8px;align-items:flex-start;color:var(--ink);font-size:14.5px}
+.chip .d li::before{content:"";flex:none;width:6px;height:6px;border-radius:50%;background:var(--gold);margin-top:8px}
+.chip .bar{position:absolute;left:54px;right:26px;bottom:10px;height:3px;border-radius:3px;background:#d2d2d7;overflow:hidden;opacity:0;transition:opacity .3s}
+.chip .bar i{position:absolute;inset:0;background:var(--green);transform-origin:left;transform:scaleX(var(--f,0))}
+.chip[aria-expanded=true] .bar{opacity:1}
+.cl-art2{position:relative;padding:0 0 9% 9%}
+.cl-photo{position:relative;border-radius:26px;overflow:hidden;aspect-ratio:4/3;background:#1d1d1f;box-shadow:0 30px 60px -30px rgba(0,0,0,.5)}
+.cl-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .45s,transform 6s linear;transform:scale(1.08)}
+.cl-photo img.on{transform:scale(1)}
+.cl-photo img.sw{opacity:0}
+.cl-photo::after{content:"";position:absolute;inset:45% 0 0 0;background:linear-gradient(rgba(0,0,0,0),rgba(0,0,0,.72));pointer-events:none}
+.cl-photo .ph{position:absolute;right:14px;top:14px;z-index:2}
+.cl-info{position:absolute;left:30%;right:16px;bottom:16px;z-index:2;color:#fff}
+.cl-info .cap{margin:0 0 10px;font-size:clamp(15px,1.4vw,19px);font-weight:600;line-height:1.3;text-shadow:0 1px 12px rgba(0,0,0,.5)}
+.cl-pk{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.cl-pk small{font-size:12px;color:rgba(255,255,255,.75);margin-right:2px}
+.cl-pk span{font:700 12px/1 var(--sans);padding:7px 9px;border-radius:980px;background:rgba(255,255,255,.14);color:rgba(255,255,255,.45);transition:background .4s,color .4s,transform .4s var(--out)}
+.cl-pk span.on{background:#e9c983;color:#1b1206;transform:translateY(-2px)}
+.cl-art2 canvas{position:absolute;left:-2%;bottom:-2%;width:40%;aspect-ratio:1;filter:drop-shadow(0 18px 24px rgba(0,0,0,.35))}
+@media(max-width:900px){.closer{grid-template-columns:1fr}.cl-art2{order:-1}.cl-info{left:34%}}
+@media(max-width:520px){.cl-info .cap{font-size:14px}.cl-pk small{display:none}.cl-pk span{padding:6px 7px;font-size:11px}}
+
+/* ---------- reception (dark, animated) ---------- */
+#reception{background:#000;color:#f5f5f7}
+#reception .lede{color:#a1a1a6}
+#reception .eyebrow{color:#e9c983}
+.rx{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:32px}
+@media(max-width:900px){.rx{grid-template-columns:1fr}}
+.rxc{background:#141416;border:1px solid #232326;border-radius:28px;overflow:hidden;display:flex;flex-direction:column;transition:transform .5s var(--out),border-color .3s}
+.rxc:hover{transform:translateY(-6px);border-color:#3a3a3e}
+.rxv{position:relative;aspect-ratio:4/3;overflow:hidden;background:radial-gradient(80% 70% at 50% 40%,#1e2a24,#0b0b0c)}
+.rxb{padding:22px 24px 26px}
+.rxb h3{font-size:22px;margin-bottom:6px}
+.rxb p{margin:0;color:#a1a1a6;font-size:15.5px}
+.rxt{display:flex;gap:6px;flex-wrap:wrap;margin-top:14px}
+.rxt span{font:600 12px/1 var(--sans);padding:7px 10px;border-radius:980px;background:#1f1f22;color:#e9c983}
+/* LED wall */
+.led{position:absolute;left:12%;right:12%;top:11%;bottom:12%}
+.ledscr{position:absolute;inset:0 0 16% 0;border-radius:6px;overflow:hidden;box-shadow:0 0 0 6px #1d1d1f,0 0 70px rgba(233,201,131,.35)}
+.ledscr img{width:100%;height:100%;object-fit:cover;filter:saturate(1.25) brightness(1.1);animation:ledk 9s ease-in-out infinite alternate}
+@keyframes ledk{to{transform:scale(1.14)}}
+.ledscr .px{position:absolute;inset:0;background:radial-gradient(circle,transparent 42%,rgba(0,0,0,.55) 62%) 0 0/5px 5px}
+.ledscr .sw2{position:absolute;inset:0;background:linear-gradient(100deg,transparent 40%,rgba(255,255,255,.2) 50%,transparent 60%);animation:sweep 4s linear infinite;transform:translateX(-100%)}
+@keyframes sweep{to{transform:translateX(100%)}}
+.ledscr .live{position:absolute;left:10px;top:10px;font:700 11px/1 var(--sans);color:#fff;background:rgba(220,38,38,.92);padding:5px 7px;border-radius:4px;animation:blink 1.6s steps(2) infinite}
+@keyframes blink{50%{opacity:.5}}
+.legs{position:absolute;left:22%;right:22%;bottom:0;height:16%;border-left:6px solid #2c2c2e;border-right:6px solid #2c2c2e}
+.legs::after{content:"";position:absolute;left:-30%;right:-30%;bottom:0;height:5px;background:#2c2c2e;border-radius:4px}
+.led::after{content:"";position:absolute;left:-10%;right:-10%;bottom:-8%;height:30%;background:radial-gradient(closest-side,rgba(233,201,131,.25),transparent);filter:blur(6px)}
+/* selfie booth */
+.sb::before{content:"";position:absolute;left:50%;top:58%;bottom:7%;width:5px;background:#3a3a3e;transform:translateX(-50%)}
+.sb::after{content:"";position:absolute;left:38%;right:38%;bottom:6%;height:5px;background:#3a3a3e;border-radius:4px}
+.sb .ring{position:absolute;left:50%;top:40%;width:42%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;border:10px solid #fff3d6;box-shadow:0 0 30px rgba(255,240,200,.7),inset 0 0 30px rgba(255,240,200,.45);animation:ringp 3s ease-in-out infinite}
+@keyframes ringp{50%{box-shadow:0 0 60px rgba(255,240,200,1),inset 0 0 44px rgba(255,240,200,.7)}}
+.sb .cam{position:absolute;left:50%;top:40%;width:17%;aspect-ratio:1.4;transform:translate(-50%,-50%);background:#1d1d1f;border-radius:8px;box-shadow:inset 0 0 0 2px #3a3a3e}
+.sb .cam::after{content:"";position:absolute;left:50%;top:50%;width:48%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle at 35% 35%,#6a7c8a,#0b0b0c 60%);box-shadow:0 0 0 2px #b8862f}
+.sb .pol{position:absolute;right:9%;bottom:9%;width:27%;background:#fff;padding:5% 5% 15%;border-radius:4px;box-shadow:0 14px 30px rgba(0,0,0,.55);animation:pol 6s ease-in-out infinite;z-index:2}
+.sb .pol img{width:100%;aspect-ratio:1;object-fit:cover;animation:dev 6s ease-in-out infinite}
+@keyframes pol{0%,18%{transform:translateY(60%) rotate(0);opacity:0}32%,86%{transform:translateY(0) rotate(8deg);opacity:1}100%{transform:translateY(0) rotate(8deg);opacity:0}}
+@keyframes dev{0%,32%{filter:brightness(2.4) sepia(.6) blur(2px)}70%,100%{filter:none}}
+.sb .pol2{right:auto;left:9%;animation-delay:-3s}
+.sb .pol2 img{animation-delay:-3s}
+@keyframes pol2{}
+.sb .flash{position:absolute;inset:0;background:#fff;opacity:0;animation:flash 6s infinite;z-index:3;pointer-events:none}
+@keyframes flash{0%,13%{opacity:0}15%{opacity:.85}24%,100%{opacity:0}}
+/* 360 spin */
+.sp3{perspective:600px}
+.sp3 .plat{position:absolute;left:50%;top:72%;width:64%;aspect-ratio:1;transform:translate(-50%,-50%) rotateX(74deg)}
+.sp3 .plat::before{content:"";position:absolute;inset:20%;border-radius:50%;background:radial-gradient(#3a3a3e,#1d1d1f);box-shadow:0 0 0 3px #b8862f,0 0 50px rgba(233,201,131,.45)}
+.sp3 .ringa{position:absolute;inset:0;border-radius:50%;border:2px dashed rgba(233,201,131,.45);animation:spin 12s linear infinite reverse}
+.sp3 .arm{position:absolute;inset:0;animation:spin 3.2s linear infinite}
+.sp3 .arm b{position:absolute;left:50%;top:-4%;width:10%;aspect-ratio:1;margin-left:-5%;border-radius:50%;background:#e9c983;box-shadow:0 0 22px #e9c983}
+@keyframes spin{to{transform:rotate(360deg)}}
+.sp3 .who{position:absolute;left:50%;bottom:30%;width:23%;aspect-ratio:3/4;transform:translateX(-50%);border-radius:10px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.6);animation:turn 3.2s ease-in-out infinite}
+.sp3 .who img{width:100%;height:100%;object-fit:cover}
+@keyframes turn{0%,100%{transform:translateX(-50%) rotateY(-14deg)}50%{transform:translateX(-50%) rotateY(14deg)}}
+.sp3 .deg{position:absolute;right:8%;top:9%;font:800 clamp(30px,3.2vw,44px)/1 var(--sans);color:transparent;-webkit-text-stroke:1.5px #e9c983;letter-spacing:-.02em}
+.sp3 .slo{position:absolute;left:8%;top:11%;font:700 11px/1 var(--sans);letter-spacing:.12em;color:#e9c983;padding:6px 8px;border:1px solid rgba(233,201,131,.5);border-radius:4px}
+@media(prefers-reduced-motion:reduce){.rxv *,.rxv *::before,.rxv *::after{animation:none!important}.sb .pol{opacity:1;transform:rotate(8deg)}}
 
 /* ---------- pinned focus scene ---------- */
 .focus{position:relative;height:270vh;background:#fff}
@@ -432,6 +515,7 @@ img,video{-webkit-touch-callout:none}
    <a href="#highlights" data-ta="சிறப்பம்சங்கள்">Highlights</a>
    <a href="#closer" data-ta="அருகில் பார்க்க">Closer look</a>
    <a href="#compare" data-ta="பேக்கேஜ்கள்">Packages</a>
+   <a href="#reception" data-ta="கூடுதல்">Add-ons</a>
    <a href="#gallery" data-ta="கேலரி">Gallery</a>
    <a href="#plan" data-ta="திட்டமிடு">Plan</a>
    <a href="#contact" data-ta="தொடர்பு">Contact</a>
@@ -463,9 +547,10 @@ img,video{-webkit-touch-callout:none}
 <section class="sec gray" id="closer">
  <div class="wrap">
   <h2 class="h-m rv" data-ta="அருகில் பாருங்கள்.">Take a closer look.</h2>
+  <p class="lede rv" style="margin-top:10px" data-ta="ஒவ்வொரு கவரேஜும், அது எந்த பேக்கேஜில் உள்ளது என்பதும்.">Every kind of coverage, and the packages it comes in.</p>
   <div class="closer rv">
    <div class="chips" id="chips"></div>
-   <div class="cl-art"><canvas id="clLens" aria-hidden="true"></canvas><img class="cl-ph sw" id="clPh" alt="Sample photo" decoding="async"><p class="cl-cap" id="clCap"></p></div>
+   <div class="cl-art2"><div class="cl-photo"><img id="clPh" class="sw" alt="Sample photo" decoding="async"><span class="ph" data-ta="மாதிரிப் படம்">Sample photo</span><div class="cl-info"><p class="cap" id="clCap"></p><div class="cl-pk" id="clPk"></div></div></div><canvas id="clLens" aria-hidden="true"></canvas></div>
   </div>
  </div>
 </section>
@@ -491,12 +576,23 @@ img,video{-webkit-touch-callout:none}
   <div class="tile w3 blk rv"><svg class="ic"><use href="#i-album"/></svg><div><div class="k">3 <small data-ta="ஜுவல் பாக்ஸ்">Jewel Box</small></div><p data-ta="பேக்கேஜ் 4 மற்றும் 5-ல் மூன்று ஜுவல் பாக்ஸ் ஆல்பங்கள்.">Packages Four and Five come with <b>Album – 3 (Jewel Box)</b>.</p></div></div>
   <div class="tile w3 green rv"><svg class="ic"><use href="#i-usb"/></svg><div><div class="k">2 <small data-ta="படங்கள்">films</small></div><p data-ta="எடிட் செய்த வீடியோக்களும் புகைப்படங்களும் பென்டிரைவில். பேக்கேஜ் 5-ல் இரண்டு சினிமாட்டிக் வீடியோக்கள்; பேக்கேஜ் 3, 4-ல் ஒன்று.">Edited videos and photo soft copies on a <b>pendrive</b>, with two <b>cinematic videos</b> in Package Five and one in Packages Three and Four.</p></div></div>
   <div class="tile w3 photo rv"><img class="tbg" src="https://images.pexels.com/photos/20493946/pexels-photo-20493946.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="" loading="lazy" decoding="async"><span class="ph sp" data-ta="மாதிரிப் படம்">Sample photo</span><svg class="ic"><use href="#i-frame"/></svg><div><div class="k" style="font-size:clamp(34px,4.2vw,58px)" data-ta="ஃபிரேம் & காலண்டர்">Frames &amp; calendar</div><p data-ta="பேக்கேஜ் 1-ல் ஒரு புகைப்பட ஃபிரேம், பேக்கேஜ் 2 முதல் 4 வரை இரண்டு; பேக்கேஜ் 1 முதல் 4 வரை காலண்டர்.">A <b>Photo Frame</b> in Package One and two in Packages Two to Four, with a <b>Calendar</b> in Packages One to Four.</p></div></div>
-  <h2 class="h-m rv" style="margin-top:70px" data-ta="வரவேற்புக்காக உருவாக்கப்பட்டது.">Made for the reception.</h2>
-  <div class="adds">
-   <div class="add rv"><svg class="ic"><use href="#i-led"/></svg><h3 data-ta="LED திரை">LED Wall</h3><p data-ta="எல்லா விருந்தினரும் மேடையைப் பார்க்க. பேக்கேஜ் 4 மற்றும் 5-ல் அடங்கும், அல்லது கூடுதலாக.">So every guest sees the stage. Included in Packages Four and Five, or as an add-on.</p></div>
-   <div class="add rv"><svg class="ic"><use href="#i-selfie"/></svg><h3 data-ta="செல்ஃபி பூத்">Selfie Booth</h3><p data-ta="விருந்தினர்கள் தாங்களே புகைப்படம் எடுத்துக்கொள்ள. கூடுதல் சேவை.">Guests take their own photos through the evening. Available as an add-on.</p></div>
-   <div class="add rv"><svg class="ic"><use href="#i-360"/></svg><h3 data-ta="360° ஸ்பின்">360° Spin</h3><p data-ta="பகிர்ந்துகொள்ள ஸ்லோ-மோஷன் சுழலும் வீடியோ. கூடுதல் சேவை.">Slow-motion spinning video clips to share. Available as an add-on.</p></div>
+ </div>
+</section>
+
+<section class="sec" id="reception">
+ <div class="wrap">
+  <p class="eyebrow rv" data-ta="கூடுதல் சேவைகள்">Add-ons</p>
+  <h2 class="h-m rv" data-ta="வரவேற்புக்காக உருவாக்கப்பட்டது.">Made for the reception.</h2>
+  <p class="lede rv" style="margin-top:10px" data-ta="மாலை நேரத்தையும் கதையின் ஒரு பகுதியாக்குங்கள்.">Make the evening part of the story, for you and every guest.</p>
+  <div class="rx">
+   <article class="rxc rv"><div class="rxv"><div class="led"><div class="ledscr"><img src="https://images.pexels.com/photos/33914531/pexels-photo-33914531.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=700" alt="" loading="lazy" decoding="async"><i class="px"></i><i class="sw2"></i><span class="live">● LIVE</span></div><div class="legs"></div></div></div>
+    <div class="rxb"><h3 data-ta="LED திரை">LED Wall</h3><p data-ta="மேடையை நேரலையாக ஒரு பெரிய திரையில் காட்டுகிறது, அதனால் அரங்கின் பின்னால் உள்ள விருந்தினர்களும் பார்க்கலாம்.">The stage, live on a big screen, so guests at the back of the hall see every moment.</p><div class="rxt"><span data-ta="பேக்கேஜ் 4 & 5-ல் அடங்கும்">Included in Packages Four &amp; Five</span><span data-ta="கூடுதலாகவும் கிடைக்கும்">Also as an add-on</span></div></div></article>
+   <article class="rxc rv"><div class="rxv sb"><div class="ring"></div><div class="cam"></div><div class="pol"><img src="https://images.pexels.com/photos/30458555/pexels-photo-30458555.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=300" alt="" loading="lazy" decoding="async"></div><div class="pol pol2"><img src="https://images.pexels.com/photos/35441120/pexels-photo-35441120.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=300" alt="" loading="lazy" decoding="async"></div><i class="flash"></i></div>
+    <div class="rxb"><h3 data-ta="செல்ஃபி பூத்">Selfie Booth</h3><p data-ta="ரிங் லைட்டுடன் ஒரு பூத்; விருந்தினர்கள் மாலை முழுவதும் தாங்களே புகைப்படம் எடுத்துக்கொள்ளலாம்.">A booth with a ring light where guests take their own photos all evening.</p><div class="rxt"><span data-ta="கூடுதல் சேவை">Add-on</span></div></div></article>
+   <article class="rxc rv"><div class="rxv sp3"><span class="slo">SLOW-MO</span><span class="deg">360°</span><div class="plat"><i class="ringa"></i><i class="arm"><b></b></i></div><div class="who"><img src="https://images.pexels.com/photos/27114962/pexels-photo-27114962.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=300" alt="" loading="lazy" decoding="async"></div></div>
+    <div class="rxb"><h3 data-ta="360° ஸ்பின்">360° Spin</h3><p data-ta="மேடையில் நிற்பவரைச் சுற்றி கேமரா சுழன்று, பகிர்வதற்கு ஸ்லோ-மோஷன் வீடியோக்களை எடுக்கிறது.">A camera circles you on a platform for slow-motion clips that are made to share.</p><div class="rxt"><span data-ta="கூடுதல் சேவை">Add-on</span></div></div></article>
   </div>
+  <p class="note rv" style="color:#86868b" data-ta="கூடுதல் சேவைகளின் விலைக்கு ஸ்டுடியோவை அழைக்கவும். படங்கள் Pexels-லிருந்து மாதிரிகள்.">Call the studio for add-on prices. Photos are samples from Pexels.</p>
  </div>
 </section>
 
@@ -709,11 +805,21 @@ const HL=[
  [7605172,['<b>Drone.</b> The venue and the crowd, from the sky.','<b>ட்ரோன்.</b> மேலிருந்து அரங்கமும் கூட்டமும்.']],
  [30458521,['<b>Pre wedding.</b> A photo and video shoot before the big day.','<b>ப்ரீ-வெட்டிங்.</b> பெரிய நாளுக்கு முன் ஒரு ஷூட்.']]];
 const CL=[
- [['Traditional photo and video','பாரம்பரிய புகைப்படம் & வீடியோ'],['<b>In every package.</b> A traditional photographer and videographer record each ritual in order, from the muhurtham onwards.','<b>எல்லா பேக்கேஜிலும்.</b> முகூர்த்தம் முதல் ஒவ்வொரு சடங்கும் வரிசையாக.'],{yaw:0,ap:.25},['f/8 · every ritual, sharp','f/8 · ஒவ்வொரு சடங்கும் தெளிவாக'],32235787],
- [['Candid','கேண்டிட்'],['<b>From Package Two.</b> Unposed moments: the laugh, the glance, the tear. Packages Three to Five add a separate candid photographer and videographer.','<b>பேக்கேஜ் 2 முதல்.</b> இயல்பான தருணங்கள். பேக்கேஜ் 3 முதல் தனி கேண்டிட் புகைப்படம் & வீடியோ.'],{yaw:.55,ap:.9},['f/1.8 · soft background, warm light','f/1.8 · மென்மையான பின்னணி'],17841215],
- [['Cinematic films','சினிமாட்டிக் படங்கள்'],['<b>From Package Three.</b> An edited cinematic video on your pendrive; two in Package Five.','<b>பேக்கேஜ் 3 முதல்.</b> பென்டிரைவில் சினிமாட்டிக் வீடியோ; பேக்கேஜ் 5-ல் இரண்டு.'],{yaw:.95,ap:.6},['24 frames a second, edited to music','இசையுடன் எடிட்'],14311014],
- [['Drone and LED Wall','ட்ரோன் & LED திரை'],['<b>Packages Four and Five.</b> Drone – 1 and LED Wall – 1 included, so the whole hall sees the stage.','<b>பேக்கேஜ் 4, 5.</b> ட்ரோன் – 1, LED திரை – 1 அடங்கும்.'],{yaw:.3,ap:.4},['The view from above','மேலிருந்து பார்வை'],7605174],
- [['Pre wedding','ப்ரீ-வெட்டிங்'],['<b>Package Five.</b> Pre Wedding (Photo + Video), plus everything in Package Four.','<b>பேக்கேஜ் 5.</b> ப்ரீ-வெட்டிங் (புகைப்படம் + வீடியோ), பேக்கேஜ் 4-ல் உள்ள அனைத்தும்.'],{yaw:.7,ap:1},['Golden hour, wide open','கோல்டன் ஹவர்'],35441120]];
+ {t:['Traditional photo and video','பாரம்பரிய புகைப்படம் & வீடியோ'],d:['<b>In every package.</b> A traditional photographer and videographer record each ritual in order, from the muhurtham onwards.','<b>எல்லா பேக்கேஜிலும்.</b> முகூர்த்தம் முதல் ஒவ்வொரு சடங்கும் வரிசையாகப் பதிவு செய்யப்படும்.'],
+  b:[['Traditional Photography – 1 and Traditional Videography – 1','பாரம்பரிய புகைப்படம் – 1, பாரம்பரிய வீடியோ – 1'],['Edited videos and photo soft copies on a pendrive','எடிட் செய்த வீடியோக்களும் புகைப்படங்களும் பென்டிரைவில்'],['An album in every package: with bag (One to Three) or 3 Jewel Box (Four and Five)','ஒவ்வொரு பேக்கேஜிலும் ஆல்பம்: பையுடன் (1–3) அல்லது 3 ஜுவல் பாக்ஸ் (4, 5)']],
+  l:{yaw:0,ap:.25},c:['f/8 · every ritual, sharp','f/8 · ஒவ்வொரு சடங்கும் தெளிவாக'],ph:20775588,k:[1,2,3,4,5]},
+ {t:['Candid','கேண்டிட்'],d:['<b>From Package Two.</b> Unposed moments: the laugh, the glance, the tear.','<b>பேக்கேஜ் 2 முதல்.</b> இயல்பான தருணங்கள்: சிரிப்பு, பார்வை, கண்ணீர்.'],
+  b:[['Package Two: Candid (Photo/Video) – 1','பேக்கேஜ் 2: கேண்டிட் (புகைப்படம்/வீடியோ) – 1'],['Packages Three to Five: Candid Photo – 1 and Candid Video – 1','பேக்கேஜ் 3–5: கேண்டிட் புகைப்படம் – 1, கேண்டிட் வீடியோ – 1'],['Candid Album in Packages Two and Three','பேக்கேஜ் 2, 3-ல் கேண்டிட் ஆல்பம்']],
+  l:{yaw:.55,ap:.9},c:['f/1.8 · soft background, warm light','f/1.8 · மென்மையான பின்னணி'],ph:16523921,k:[2,3,4,5]},
+ {t:['Cinematic films','சினிமாட்டிக் படங்கள்'],d:['<b>From Package Three.</b> Your day edited like a film, delivered on your pendrive.','<b>பேக்கேஜ் 3 முதல்.</b> திரைப்படம் போல எடிட் செய்யப்பட்டு, பென்டிரைவில்.'],
+  b:[['Packages Three and Four: cinematic video – 1','பேக்கேஜ் 3, 4: சினிமாட்டிக் வீடியோ – 1'],['Package Five: cinematic videos – 2','பேக்கேஜ் 5: சினிமாட்டிக் வீடியோக்கள் – 2'],['Delivered with your edited traditional video','எடிட் செய்த பாரம்பரிய வீடியோவுடன்']],
+  l:{yaw:.95,ap:.6},c:['Edited like a film','திரைப்படம் போல'],ph:14311014,k:[3,4,5]},
+ {t:['Drone and LED Wall','ட்ரோன் & LED திரை'],d:['<b>Packages Four and Five.</b> The venue from the sky, and a live LED Wall so the whole hall sees the stage.','<b>பேக்கேஜ் 4, 5.</b> மேலிருந்து அரங்கம், மற்றும் முழு அரங்கமும் மேடையைப் பார்க்க LED திரை.'],
+  b:[['Drone – 1','ட்ரோன் – 1'],['LED Wall – 1','LED திரை – 1'],['LED Wall also available as an add-on','LED திரை கூடுதலாகவும் கிடைக்கும்']],
+  l:{yaw:.3,ap:.4},c:['The view from above','மேலிருந்து பார்வை'],ph:7605172,k:[4,5]},
+ {t:['Pre wedding','ப்ரீ-வெட்டிங்'],d:['<b>Package Five.</b> A photo and video shoot before the wedding day.','<b>பேக்கேஜ் 5.</b> திருமண நாளுக்கு முன் ஒரு புகைப்படம் & வீடியோ ஷூட்.'],
+  b:[['Pre Wedding (Photo + Video)','ப்ரீ-வெட்டிங் (புகைப்படம் + வீடியோ)'],['Plus everything in Package Four','பேக்கேஜ் 4-ல் உள்ள அனைத்தும்'],['Album – 3 (Jewel Box) and 2 cinematic videos','ஆல்பம் – 3 (ஜுவல் பாக்ஸ்), 2 சினிமாட்டிக் வீடியோக்கள்']],
+  l:{yaw:.7,ap:1},c:['Golden hour, wide open','கோல்டன் ஹவர்'],ph:30458521,k:[5]}];
 
 /* ---------- canvas helpers ---------- */
 function fit(cv){const r=cv.getBoundingClientRect(),w=Math.round(r.width*DPR),h=Math.round(r.height*DPR);if(cv.width!==w||cv.height!==h){cv.width=w;cv.height=h}const c=cv.getContext('2d');c.setTransform(DPR,0,0,DPR,0,0);return [c,r.width,r.height]}
@@ -725,15 +831,21 @@ function drawHero(t){const [c,w,h]=fit(hCv);c.clearRect(0,0,w,h);const p=clamp(s
  drawLens(c,w/2,h*.5+Math.sin(t/900)*R*.03*(RM?0:1)-p*R*.2,R*(1-p*.15),{yaw:.55*(1-p)+.05*Math.sin(t/1700)*(RM?0:1),ap:.55+.35*p})}
 
 /* closer look */
-const clCv=$('#clLens');let clCur={yaw:.4,ap:.5},clTo={yaw:0,ap:.25},clIdx=0;
-function drawCloser(){const [c,w,h]=fit(clCv);c.clearRect(0,0,w,h);clCur.yaw+=(clTo.yaw-clCur.yaw)*.08;clCur.ap+=(clTo.ap-clCur.ap)*.08;drawLens(c,w*.38,h*.48,Math.min(w*.3,h*.4),clCur)}
+const clCv=$('#clLens');let clCur={yaw:.6,ap:.2},clTo={...CL[0].l},clIdx=0,clT0=performance.now(),clHover=false,clVis=false;const CLD=5500;
+function drawCloser(){const [c,w,h]=fit(clCv);c.clearRect(0,0,w,h);clCur.yaw+=(clTo.yaw-clCur.yaw)*.08;clCur.ap+=(clTo.ap-clCur.ap)*.08;drawLens(c,w/2,h/2,w*.36,clCur)}
 function renderChips(){
- $('#chips').innerHTML=CL.map((x,i)=>`<button class="chip" type="button" aria-expanded="${i===clIdx}" data-i="${i}"><span class="t"><i aria-hidden="true"></i>${esc(T(x[0][0],x[0][1]))}</span><span class="d"><div>${T(x[1][0],x[1][1])}</div></span></button>`).join('');
+ $('#chips').innerHTML=CL.map((x,i)=>`<button class="chip" type="button" aria-expanded="${i===clIdx}" data-i="${i}"><span class="t"><i aria-hidden="true"></i>${esc(T(x.t[0],x.t[1]))}</span><span class="d"><div>${T(x.d[0],x.d[1])}<ul>${x.b.map(q=>`<li>${esc(T(q[0],q[1]))}</li>`).join('')}</ul></div></span><span class="bar" aria-hidden="true"><i></i></span></button>`).join('');
+ const it=CL[clIdx];$('#clCap').textContent=T(it.c[0],it.c[1]);
+ $('#clPk').innerHTML=`<small>${T('Included in','அடங்கியவை')}</small>`+[1,2,3,4,5].map(n=>`<span class="${it.k.includes(n)?'on':''}" title="Package ${n}">P${n}</span>`).join('');
  setClPh();
- $('#clCap').textContent=clIdx<0?T('Choose a feature to look closer.','அருகில் பார்க்க ஒன்றைத் தேர்ந்தெடுங்கள்.'):T(CL[clIdx][3][0],CL[clIdx][3][1]);
 }
-function setClPh(){const i=clIdx<0?0:clIdx,el=$('#clPh'),u=PXU(CL[i][4],640);if(el.dataset.u===u)return;el.dataset.u=u;el.classList.add('sw');setTimeout(()=>{el.onload=()=>el.classList.remove('sw');el.src=u},RM?0:220)}
-$('#chips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;const i=+b.dataset.i;clIdx=clIdx===i?-1:i;clTo=clIdx<0?{yaw:.4,ap:.5}:{...CL[i][2]};renderChips()});
+function setClPh(){const el=$('#clPh'),u=PXU(CL[clIdx].ph,960);if(el.dataset.u===u)return;el.dataset.u=u;el.classList.add('sw');el.classList.remove('on');setTimeout(()=>{el.onload=()=>{el.classList.remove('sw');requestAnimationFrame(()=>el.classList.add('on'))};el.src=u},RM?0:300)}
+function goCL(i){clIdx=(i+CL.length)%CL.length;clTo={...CL[clIdx].l};clT0=performance.now();renderChips()}
+$('.closer').addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')clHover=true});
+$('.closer').addEventListener('pointerleave',()=>{clHover=false});
+new IntersectionObserver(e=>{clVis=e[0].isIntersecting;if(clVis)clT0=performance.now()-((+($('.chip[aria-expanded=true] .bar i')?.style.getPropertyValue('--f'))||0)*CLD)},{threshold:.35}).observe($('.closer'));
+function tickCL(){if(RM||!clVis)return;const bar=$('.chip[aria-expanded=true] .bar i');if(clHover){clT0=performance.now()-(+(bar?.style.getPropertyValue('--f'))||0)*CLD;return}const f=clamp((performance.now()-clT0)/CLD);if(bar)bar.style.setProperty('--f',f.toFixed(4));if(f>=1)goCL(clIdx+1)}
+$('#chips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;goCL(+b.dataset.i)});
 
 /* pinned focus scene */
 const fs=$('#focus'),fCv=$('#focusLens'),lines=$$('#focus .line'),fin=$('#focus .final');
@@ -836,6 +948,7 @@ let hlVis=false;new IntersectionObserver(e=>hlVis=e[0].isIntersecting,{threshold
 function loop(t){
  if(inView(hCv))drawHero(t);
  if(inView(clCv))drawCloser();
+ tickCL();
  if(!RM&&inView(fs))drawFocus(t);
  if(inView($('#cmp')))drawMinis(t);
  if(inView($('#pxLens')))drawPX(t);
